@@ -1,0 +1,171 @@
+name: 订阅流量监控（每条显示今日用量版）
+description: 订阅流量监控：中号 3-4 个订阅时每行显示该订阅今日用量，左侧合计今日不被挤掉；仪表盘与环形两种版式（LAYOUT 切换），最多 4 个订阅。基于 Aswoth/Egern--Widget 的 Hark 融合版改。
+icon: https://raw.githubusercontent.com/Aswoth/Egern--Widget/main/icon/Hark-Merged-Icon.png
+env_schema:
+  CONFIG:
+    name: 一键粘贴四条订阅链接
+    description: 四条链接一行一条，顺序：圣何塞、英国9929、美西4837、hk-v6。粘完保存即可，下面各栏不用填。
+  SUB1_URL:
+    name: 订阅1 链接
+    description: 第 1 个订阅地址（必填）
+    default_value: ''
+  SUB1_NAME:
+    name: 订阅1 名称
+    description: 显示在组件上的名称
+    default_value: ''
+  SUB1_RESET_DAY:
+    name: 订阅1 流量重置日
+    description: 每月几号重置（1~31），留空不显示
+    default_value: ''
+  SUB1_TOTAL_GB:
+    name: 订阅1 套餐总量 (GB)
+    description: 订阅只返回剩余流量时用来估算总量，留空默认 100
+    default_value: ''
+  SUB2_URL:
+    name: 订阅2 链接
+    description: 第 2 个订阅地址（可选）
+    default_value: ''
+  SUB2_NAME:
+    name: 订阅2 名称
+    description: 显示在组件上的名称
+    default_value: ''
+  SUB2_RESET_DAY:
+    name: 订阅2 流量重置日
+    description: 每月几号重置（1~31），留空不显示
+    default_value: ''
+  SUB2_TOTAL_GB:
+    name: 订阅2 套餐总量 (GB)
+    description: 订阅只返回剩余流量时用来估算总量，留空默认 100
+    default_value: ''
+  SUB3_URL:
+    name: 订阅3 链接
+    description: 第 3 个订阅地址（可选）
+    default_value: ''
+  SUB3_NAME:
+    name: 订阅3 名称
+    description: 显示在组件上的名称
+    default_value: ''
+  SUB3_RESET_DAY:
+    name: 订阅3 流量重置日
+    description: 每月几号重置（1~31），留空不显示
+    default_value: ''
+  SUB3_TOTAL_GB:
+    name: 订阅3 套餐总量 (GB)
+    description: 订阅只返回剩余流量时用来估算总量，留空默认 100
+    default_value: ''
+  SUB4_URL:
+    name: 订阅4 链接
+    description: 第 4 个订阅地址（可选）
+    default_value: ''
+  SUB4_NAME:
+    name: 订阅4 名称
+    description: 显示在组件上的名称
+    default_value: ''
+  SUB4_RESET_DAY:
+    name: 订阅4 流量重置日
+    description: 每月几号重置（1~31），留空不显示
+    default_value: ''
+  SUB4_TOTAL_GB:
+    name: 订阅4 套餐总量 (GB)
+    description: 订阅只返回剩余流量时用来估算总量，留空默认 100
+    default_value: ''
+  WIDGET_TITLE:
+    name: 组件标题
+    description: 多个订阅时显示的标题，默认「订阅流量」
+    default_value: ''
+  REFRESH_HOURS:
+    name: 刷新间隔（小时）
+    description: 范围 0.5 ~ 24
+    default_value: '2'
+  SUBSCRIPTION_USER_AGENT:
+    name: 自定义 User-Agent
+    description: 可选，留空自动尝试 clash.meta / Surge 等常见标识
+    default_value: ''
+  CARD_INDEX:
+    name: 大字卡选第几条订阅
+    description: LAYOUT=card 时生效，1=圣何塞 2=英国9929 3=美西4837 4=hk-v6
+    default_value: '1'
+  WIDGET_STYLE:
+    name: 样式
+    description: glass 透明（默认，根容器不设背景渐变，壁纸透出来）；classic 原版渐变背景
+    options: ["glass", "classic"]
+    default_value: 'glass'
+  LAYOUT:
+    name: 版式
+    description: rings 环形版（默认，同心圆环 + 列表）；v2 仪表盘版；card 单机大字卡（小号一台一个，配 CARD_INDEX）
+    options: ["rings", "v2", "card"]
+    default_value: 'rings'
+scriptings:
+- generic:
+    name: 订阅流量v12
+    script_url: https://raw.githubusercontent.com/anransu983-sketch/egern-widget/main/js/sub-traffic-daily.js?v=7
+    timeout: 30
+- generic:
+    name: MyProbe探针v12
+    script_url: https://raw.githubusercontent.com/anransu983-sketch/egern-widget/main/js/myprobe.js?v=7
+    timeout: 30
+widgets:
+- name: 订阅流量v12（今日版）
+  script_name: 订阅流量v12
+- name: 流量卡v12-圣何塞
+  script_name: 订阅流量v12
+  env: { LAYOUT: card, CARD_INDEX: '1' }
+- name: 流量卡v12-英国9929
+  script_name: 订阅流量v12
+  env: { LAYOUT: card, CARD_INDEX: '2' }
+- name: 流量卡v12-美西4837
+  script_name: 订阅流量v12
+  env: { LAYOUT: card, CARD_INDEX: '3' }
+- name: 流量卡v12-hk-v6
+  script_name: 订阅流量v12
+  env: { LAYOUT: card, CARD_INDEX: '4' }
+- name: MyProbe探针v12
+  script_name: MyProbe探针v12
+- name: 探针详情-英国9929
+  script_name: MyProbe探针v12
+  env: { PROBE_INDEX: '1' }
+- name: 探针详情-美西4837
+  script_name: MyProbe探针v12
+  env: { PROBE_INDEX: '2' }
+- name: 探针详情-圣何塞cn2
+  script_name: MyProbe探针v12
+  env: { PROBE_INDEX: '4' }
+- name: 探针详情-快不快乐
+  script_name: MyProbe探针v12
+  env: { PROBE_INDEX: '5' }
+- name: 探针线路-英国9929
+  script_name: MyProbe探针v12
+  env: { PROBE_INDEX: '1', PROBE_PAGE: route }
+- name: 探针流量-英国9929
+  script_name: MyProbe探针v12
+  env: { PROBE_INDEX: '1', PROBE_PAGE: traffic }
+- name: 探针规格-英国9929
+  script_name: MyProbe探针v12
+  env: { PROBE_INDEX: '1', PROBE_PAGE: spec }
+- name: 探针线路-美西4837
+  script_name: MyProbe探针v12
+  env: { PROBE_INDEX: '2', PROBE_PAGE: route }
+- name: 探针流量-美西4837
+  script_name: MyProbe探针v12
+  env: { PROBE_INDEX: '2', PROBE_PAGE: traffic }
+- name: 探针规格-美西4837
+  script_name: MyProbe探针v12
+  env: { PROBE_INDEX: '2', PROBE_PAGE: spec }
+- name: 探针线路-圣何塞cn2
+  script_name: MyProbe探针v12
+  env: { PROBE_INDEX: '4', PROBE_PAGE: route }
+- name: 探针流量-圣何塞cn2
+  script_name: MyProbe探针v12
+  env: { PROBE_INDEX: '4', PROBE_PAGE: traffic }
+- name: 探针规格-圣何塞cn2
+  script_name: MyProbe探针v12
+  env: { PROBE_INDEX: '4', PROBE_PAGE: spec }
+- name: 探针线路-快不快乐
+  script_name: MyProbe探针v12
+  env: { PROBE_INDEX: '5', PROBE_PAGE: route }
+- name: 探针流量-快不快乐
+  script_name: MyProbe探针v12
+  env: { PROBE_INDEX: '5', PROBE_PAGE: traffic }
+- name: 探针规格-快不快乐
+  script_name: MyProbe探针v12
+  env: { PROBE_INDEX: '5', PROBE_PAGE: spec }

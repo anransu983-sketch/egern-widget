@@ -563,7 +563,7 @@ function styleMode(ctx) {
 }
 
 function rootBg() {
-  return _glassMode ? {} : { backgroundImage: 'https://raw.githubusercontent.com/anransu983-sketch/egern-widget/main/img/bocchi.jpg', backgroundGradient: bg() };
+  return { backgroundImage: 'https://raw.githubusercontent.com/anransu983-sketch/egern-widget/main/img/bocchi.jpg' };
 }
 
 function layoutMode(ctx) {
@@ -1259,7 +1259,7 @@ function singleCard(ctx, list) {
   }
   const t = s.traffic;
   return {
-    type: 'widget', padding: [16, 12], backgroundGradient: { type: 'linear', colors: ['#FFF0F6D9', '#FFD6E8D9'], startPoint: { x: 0, y: 0 }, endPoint: { x: 0, y: 1 } }, refreshAfter: refreshAt(ctx),
+    type: 'widget', padding: [16, 12], backgroundImage: 'https://raw.githubusercontent.com/anransu983-sketch/egern-widget/main/img/bocchi.jpg', refreshAfter: refreshAt(ctx),
     children: [center([
       T(s.name, 17, '#7A1F4D', 'bold'),
       T(`${mode}: ${Math.round(t.total / 1024 ** 3)}GiB/月`, 13, '#C2437E', 'medium'),
@@ -1271,7 +1271,7 @@ function singleCard(ctx, list) {
       ] },
       { type: 'spacer' },
       T(stamp, 13, '#5C4453', 'medium'),
-      T(s.resetDay ? `重置日: ${s.resetDay}日` : '重置日: --', 14, '#FFD60A', 'semibold'),
+      T(s.resetDay ? `重置日: ${s.resetDay}日` : '重置日: --', 14, '#B7791F', 'semibold'),
     ], 5)],
   };
 }

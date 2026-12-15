@@ -99,7 +99,7 @@ async function loadBg(ctx) {
     BG = `data:${mime};base64,` + btoa(bin);
   } catch (e) {}
 }
-export default async function (ctx) {
+async function run(ctx) {
   await loadBg(ctx);
   const family = ctx.widgetFamily || 'systemMedium';
   let nodes = [], err = '';
@@ -151,4 +151,12 @@ export default async function (ctx) {
     ] };
   });
   return { type: 'widget', padding: [12, 14], gap: 7, ...bg(), refreshAfter, children: [head, ...rows] };
+}
+
+export default async function (ctx) {
+  const w = await run(ctx);
+  if (!BG || !w.children) return w;
+  return { ...w, padding: 6, gap: 0, children: [
+    { type: 'stack', direction: 'column', alignItems: 'start', gap: w.gap || 4,
+      backgroundColor: '#FFFFFFA6', borderRadius: 14, padding: [8, 10], children: w.children }] };
 }

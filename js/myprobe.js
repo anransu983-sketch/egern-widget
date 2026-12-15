@@ -31,7 +31,7 @@ function detailWidget(ctx, nodes, refreshAfter) {
   ] });
   const probes = (n.probes || []).slice(0, 3).map(pr =>
     T(`${pr.name} ${Math.round(pr.latency_ms || 0)}ms · 丢包 ${pr.loss_pct || 0}%`, 10, DIM, 'medium'));
-  return { type: 'widget', padding: [12, 14], gap: 6, ...bg(), refreshAfter, children: [
+  return { type: 'widget', padding: [12, 14], gap: 6, url: 'https://probe.suanran9527.com/#' + n.id, ...bg(), refreshAfter, children: [
     { type: 'stack', direction: 'row', alignItems: 'center', gap: 5, children: [
       { type: 'stack', width: 8, height: 8, borderRadius: 4, backgroundColor: n.online ? OK : BAD, children: [] },
       T(n.name, 16, INK, 'bold'), { type: 'spacer' },

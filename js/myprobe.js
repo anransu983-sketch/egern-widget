@@ -3,6 +3,7 @@ const API = 'https://probe.suanran9527.com/api/nodes';
 const INK = '#FFFFFF', DIM = '#FFE3EF', PINK = '#E5488C', OK = '#30B060', BAD = '#E5484D';
 
 function T(text, size, color, weight = 'regular', extra = {}) {
+  if (!BG) { if (color === INK) color = '#7A1F4D'; if (color === DIM) color = '#8A5A72'; }
   return { type: 'text', text: String(text), font: { size, weight }, textColor: color, maxLines: 1, minScale: 0.7, shadowColor: '#000000B3', shadowRadius: 4, shadowOffset: { x: 0, y: 0 }, ...extra };
 }
 function rate(bps) {

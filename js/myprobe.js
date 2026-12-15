@@ -4,6 +4,7 @@ const INK = '#FFFFFF', DIM = '#FFE3EF', PINK = '#E5488C', OK = '#30B060', BAD = 
 
 function T(text, size, color, weight = 'regular', extra = {}) {
   if (!BG) { if (color === INK) color = '#7A1F4D'; if (color === DIM) color = '#8A5A72'; }
+  else if (color === PINK) color = '#FFD60A';
   return { type: 'text', text: String(text), font: { size, weight }, textColor: color, maxLines: 1, minScale: 0.7, shadowColor: '#000000B3', shadowRadius: 4, shadowOffset: { x: 0, y: 0 }, ...extra };
 }
 function rate(bps) {
@@ -18,7 +19,8 @@ function bg() {
 
 function bar(pct, w = 150) {
   const v = Math.max(0, Math.min(100, pct || 0));
-  const svg = `<svg xmlns='http://www.w3.org/2000/svg' width='${w}' height='6'><rect width='${w}' height='6' rx='3' fill='#F3C6DA'/><rect width='${(w * v / 100).toFixed(1)}' height='6' rx='3' fill='#E5488C'/></svg>`;
+  const track = BG ? '#FFFFFF59' : '#F3C6DA', fill = BG ? '#FFFFFF' : '#E5488C';
+  const svg = `<svg xmlns='http://www.w3.org/2000/svg' width='${w}' height='6'><rect width='${w}' height='6' rx='3' fill='${track}'/><rect width='${(w * v / 100).toFixed(1)}' height='6' rx='3' fill='${fill}'/></svg>`;
   return { type: 'image', src: 'data:image/svg+xml,' + encodeURIComponent(svg), width: w, height: 6 };
 }
 function detailWidget(ctx, nodes, refreshAfter) {

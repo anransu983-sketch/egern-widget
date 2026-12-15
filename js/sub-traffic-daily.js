@@ -663,6 +663,12 @@ function barSvg(pct, color, w, h) {
 }
 
 function T(value, size, color, weight = 'regular', extra = {}) {
+  // 自定义背景图时与探针组件统一：白字 + 黑影，不再黑字压图
+  if (BG) {
+    if (!color || color === C.text) color = '#FFFFFF';
+    else if (color === C.dim) color = '#FFFFFFE6';
+    return { type: 'text', text: String(value), font: { size, weight }, textColor: color, maxLines: 1, minScale: 0.6, shadowColor: '#000000CC', shadowRadius: 4, shadowOffset: { x: 0, y: 0 }, ...extra };
+  }
   return { type: 'text', text: String(value), font: { size, weight }, textColor: color || C.text, maxLines: 1, minScale: 0.6, ...extra };
 }
 
@@ -675,6 +681,8 @@ function dot(color) {
 }
 
 function glass(children, extra = {}) {
+  // 自定义背景图时撤掉白玻璃面板，与探针组件一样文字直接压图，避免一白一透不协调
+  if (BG) return { type: 'stack', direction: 'column', alignItems: 'start', gap: 6, padding: 12, borderRadius: 20, backgroundColor: '#00000000', children, ...extra };
   return { type: 'stack', direction: 'column', alignItems: 'start', gap: 6, padding: 12, borderRadius: 20, backgroundColor: C.glass, ...(_glassMode ? { backgroundGradient: solidGradient(C.glass) } : {}), children, ...extra };
 }
 

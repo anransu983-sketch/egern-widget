@@ -118,3 +118,18 @@ widgets:
   env: { LAYOUT: card, CARD_INDEX: '4' }
 - name: MyProbe探针v4
   script_name: MyProbe探针v4
+- name: 探针详情-英国9929
+  script_name: MyProbe探针v4
+  env: { PROBE_INDEX: '1' }
+- name: 探针详情-美西4837
+  script_name: MyProbe探针v4
+  env: { PROBE_INDEX: '2' }
+- name: 探针详情-hk-v6
+  script_name: MyProbe探针v4
+  env: { PROBE_INDEX: '3' }
+- name: 探针详情-圣何塞cn2
+  script_name: MyProbe探针v4
+  env: { PROBE_INDEX: '4' }
+- name: 探针详情-快不快乐
+  script_name: MyProbe探针v4
+  env: { PROBE_INDEX: '5' }

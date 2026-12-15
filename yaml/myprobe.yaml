@@ -2,9 +2,9 @@ name: MyProbe 探针
 description: 自建探针节点状态：在线数、CPU/内存、实时上下行、本月流量与到期天数。波奇粉配色。
 scriptings:
 - generic:
-    name: MyProbe探针
-    script_url: https://raw.githubusercontent.com/anransu983-sketch/egern-widget/main/js/myprobe.js?v=2
+    name: MyProbe探针v2
+    script_url: https://raw.githubusercontent.com/anransu983-sketch/egern-widget/main/js/myprobe.js?v=3
     timeout: 30
 widgets:
 - name: MyProbe 探针
-  script_name: MyProbe探针
+  script_name: MyProbe探针v2v2

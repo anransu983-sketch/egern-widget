@@ -733,6 +733,10 @@ function subRow(s, i, barW, opts = {}) {
   }
   const t = s.traffic;
   const p = pctLeft(t);
+  const expDays = daysUntil(t.expireAt);
+  const cardLine = opts.cardDetail
+    ? `${fmtDate(t.expireAt)} · ${expDays == null ? '长期有效' : `剩余 ${Math.max(0, expDays)} 天`} · 剩 ${fmtBytes(t.remaining)}`
+    : null;
   return {
     type: 'stack', direction: 'column', alignItems: 'start', gap: opts.todayInline ? 2 : 4,
     children: [
@@ -743,11 +747,15 @@ function subRow(s, i, barW, opts = {}) {
           T(s.name, opts.nameSize || 12, C.text, 'semibold'),
           { type: 'spacer' },
           ...(opts.todayInline ? [T(`今日 ${s.today == null ? '--' : fmtBytes(s.today)}`, 9, color, 'semibold', { minScale: 0.8 })] : []),
-          T(fmtBytes(t.remaining), opts.valueSize || 14, C.text, 'bold'),
-          ...(p != null ? [T(`  ${Math.round(p * 100)}%`, 10, color, 'semibold')] : []),
+          ...(opts.cardDetail
+            ? [T(`${fmtBytes(t.used)} / ${fmtBytes(t.total)}`, 10, C.text, 'bold', { minScale: 0.8 }),
+               ...(p != null ? [T(`  ${Math.round((1 - p) * 100)}%`, 10, color, 'semibold')] : [])]
+            : [T(fmtBytes(t.remaining), opts.valueSize || 14, C.text, 'bold'),
+               ...(p != null ? [T(`  ${Math.round(p * 100)}%`, 10, color, 'semibold')] : [])]),
         ],
       },
       { type: 'image', src: barSvg(p == null ? 1 : p, color, barW, opts.barH || 4), width: barW, height: opts.barH || 4 },
+      ...(cardLine ? [T(cardLine, 8.5, expDays != null && expDays <= 30 ? '#E5484D' : C.dim, 'medium', { minScale: 0.75 })] : []),
       ...(opts.detailText ? [T(opts.detailText(s), 9.5, C.dim, 'medium', { minScale: 0.8 })] : []),
       ...(opts.detail ? [T(subLine(s) + (s.today != null ? ` · 今日 ${fmtBytes(s.today)}` : ''), 10, C.dim)] : []),
     ],
@@ -1118,7 +1126,7 @@ function multiMedium(ctx, list) {
               T(`今日 ${fmtBytes(sumToday)}`, 9, C.accent, 'semibold', { minScale: 0.8 }),
             ],
           },
-          glass(shown.map((s, i) => subRow(s, i, 190, { valueSize, barH, detailText, todayInline: n >= 3, nameSize: n >= 4 ? 11 : 12 })), { flex: 1, gap: n >= 4 ? 5 : (n === 3 ? 6 : 8), padding: n >= 4 ? [8, 10] : [9, 12] }),
+          glass(shown.map((s, i) => subRow(s, i, 190, { valueSize, barH, detailText, todayInline: n >= 3, cardDetail: n >= 3, nameSize: n >= 4 ? 11 : 12 })), { flex: 1, gap: n >= 4 ? 4 : (n === 3 ? 6 : 8), padding: n >= 4 ? [7, 10] : [9, 12] }),
         ],
       },
     ],

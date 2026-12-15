@@ -7,4 +7,4 @@ scriptings:
     timeout: 30
 widgets:
 - name: MyProbe 探针
-  script_name: MyProbe探针v2v2
+  script_name: MyProbe探针v2

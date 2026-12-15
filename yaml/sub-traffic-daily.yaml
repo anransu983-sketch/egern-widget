@@ -78,6 +78,10 @@ env_schema:
     name: 自定义 User-Agent
     description: 可选，留空自动尝试 clash.meta / Surge 等常见标识
     default_value: ''
+  CARD_INDEX:
+    name: 大字卡选第几条订阅
+    description: LAYOUT=card 时生效，1=圣何塞 2=英国9929 3=美西4837 4=hk-v6
+    default_value: '1'
   WIDGET_STYLE:
     name: 样式
     description: glass 透明（默认，根容器不设背景渐变，壁纸透出来）；classic 原版渐变背景
@@ -85,8 +89,8 @@ env_schema:
     default_value: 'glass'
   LAYOUT:
     name: 版式
-    description: rings 环形版（默认，同心圆环 + 列表）；v2 仪表盘版（详情卡 / 紧凑卡网格）
-    options: ["rings", "v2"]
+    description: rings 环形版（默认，同心圆环 + 列表）；v2 仪表盘版；card 单机大字卡（小号一台一个，配 CARD_INDEX）
+    options: ["rings", "v2", "card"]
     default_value: 'rings'
 scriptings:
 - generic:

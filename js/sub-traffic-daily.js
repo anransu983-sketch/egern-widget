@@ -569,7 +569,7 @@ function rootBg() {
 function layoutMode(ctx) {
   // 版式切换：LAYOUT=rings（默认，环形版）| v2（仪表盘版）
   const value = String((ctx.env || {}).LAYOUT || "rings").trim().toLowerCase();
-  return value === "v2" ? "v2" : "rings";
+  return value === "v2" || value === "card" ? value : "rings";
 }
 
 // 纯色渐变：见雷达透明版同名修补。backgroundColor 里的 {light,dark} 自适应色
@@ -1243,12 +1243,46 @@ function lockWidget(list, family) {
   };
 }
 
+// 单机大字卡（参考图样式）：小号一台一个，LAYOUT=card + CARD_INDEX=1..4 选哪条订阅
+function gib(bytes) { return `${(bytes / 1024 ** 3).toFixed(2)} GiB`; }
+function singleCard(ctx, list) {
+  const env = mergedEnv(ctx);
+  const idx = Math.min(list.length, Math.max(1, Number(env.CARD_INDEX) || 1)) - 1;
+  const s = list[idx];
+  const mode = String(env.CARD_MODE || '').trim().toLowerCase() === 'single' ? '单向流量' : '双向流量';
+  const now = new Date();
+  const stamp = `${now.getFullYear()}/${String(now.getMonth() + 1).padStart(2, '0')}/${String(now.getDate()).padStart(2, '0')} ${String(now.getHours()).padStart(2, '0')}:${String(now.getMinutes()).padStart(2, '0')}:${String(now.getSeconds()).padStart(2, '0')}`;
+  const center = (children, gap) => ({ type: 'stack', direction: 'column', alignItems: 'center', gap, children });
+  if (!s.traffic) {
+    return { type: 'widget', padding: 14, ...rootBg(), refreshAfter: refreshAt(ctx),
+      children: [center([T(s.name, 17, '#FFFFFF', 'bold'), T(s.error || '读取失败', 13, '#FF453A', 'semibold')], 8)] };
+  }
+  const t = s.traffic;
+  return {
+    type: 'widget', padding: [16, 12], ...rootBg(), refreshAfter: refreshAt(ctx),
+    children: [center([
+      T(s.name, 17, '#FFFFFF', 'bold'),
+      T(`${mode}: ${Math.round(t.total / 1024 ** 3)}GiB/月`, 13, '#C9B8FF', 'medium'),
+      { type: 'spacer' },
+      T(gib(t.used), 33, '#22D3EE', 'bold', { minScale: 0.7 }),
+      { type: 'stack', direction: 'row', alignItems: 'center', gap: 10, children: [
+        T(`↑ ${gib(t.upload)}`, 13, '#FFFFFF', 'medium', { minScale: 0.75 }),
+        T(`↓ ${gib(t.download)}`, 13, '#FFFFFF', 'medium', { minScale: 0.75 }),
+      ] },
+      { type: 'spacer' },
+      T(stamp, 13, '#FFFFFF', 'medium'),
+      T(s.resetDay ? `重置日: ${s.resetDay}日` : '重置日: --', 14, '#FFD60A', 'semibold'),
+    ], 5)],
+  };
+}
+
 export default async function (ctx) {
   _glassMode = styleMode(ctx) === "glass";
   const layout = layoutMode(ctx);
   const list = await loadAll(ctx);
   const family = ctx.widgetFamily || 'systemMedium';
   if (family.startsWith('accessory')) return lockWidget(list, family);
+  if (layout === 'card' && list.length) return singleCard(ctx, list);
   if (!list.length) return emptyWidget(ctx, '等待订阅地址', '在 Env 里填 SUB1_URL、SUB2_URL…（最多 4 个），或在 SUBSCRIPTION_URL 里用 | 分隔多个地址');
   if (list.length === 1) {
     const s = list[0];

@@ -100,3 +100,15 @@ scriptings:
 widgets:
 - name: 订阅流量监控-Hark融合（今日版）
   script_name: 订阅流量监控-Hark融合
+- name: 流量卡-圣何塞
+  script_name: 订阅流量监控-Hark融合
+  env: { LAYOUT: card, CARD_INDEX: '1' }
+- name: 流量卡-英国9929
+  script_name: 订阅流量监控-Hark融合
+  env: { LAYOUT: card, CARD_INDEX: '2' }
+- name: 流量卡-美西4837
+  script_name: 订阅流量监控-Hark融合
+  env: { LAYOUT: card, CARD_INDEX: '3' }
+- name: 流量卡-hk-v6
+  script_name: 订阅流量监控-Hark融合
+  env: { LAYOUT: card, CARD_INDEX: '4' }

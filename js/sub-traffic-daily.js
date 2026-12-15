@@ -1262,9 +1262,9 @@ function singleCard(ctx, list) {
     type: 'widget', padding: [16, 12], ...rootBg(), refreshAfter: refreshAt(ctx),
     children: [center([
       T(s.name, 17, '#FFFFFF', 'bold'),
-      T(`${mode}: ${Math.round(t.total / 1024 ** 3)}GiB/月`, 13, '#C9B8FF', 'medium'),
+      T(`${mode}: ${Math.round(t.total / 1024 ** 3)}GiB/月`, 13, '#FFB7D5', 'medium'),
       { type: 'spacer' },
-      T(gib(t.used), 33, '#22D3EE', 'bold', { minScale: 0.7 }),
+      T(gib(t.used), 33, '#FF7EB6', 'bold', { minScale: 0.7 }),
       { type: 'stack', direction: 'row', alignItems: 'center', gap: 10, children: [
         T(`↑ ${gib(t.upload)}`, 13, '#FFFFFF', 'medium', { minScale: 0.75 }),
         T(`↓ ${gib(t.download)}`, 13, '#FFFFFF', 'medium', { minScale: 0.75 }),

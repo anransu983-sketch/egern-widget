@@ -29,7 +29,7 @@ function detailWidget(ctx, nodes, refreshAfter) {
   const memUsed = n.mem_total ? (n.mem_total * (n.mem || 0) / 100 / 1048576).toFixed(1) : '--';
   const memTot = n.mem_total ? (n.mem_total / 1048576).toFixed(1) : '--';
   const diskUsed = n.disk_total ? gb(n.disk_total * (n.disk || 0) / 100) : '--';
-  const perTb = n.price && n.quota_gb ? (n.price / (n.quota_gb / 1000) / 12).toFixed(2) : null;
+  const perTb = n.price && n.quota_gb ? (n.price / (n.quota_gb / 1024) / 12).toFixed(2) : null;
   const cell = (label, val, pct, sub) => ({ type: 'stack', direction: 'column', alignItems: 'start', gap: 2, flex: 1, children: [
     { type: 'stack', direction: 'row', alignItems: 'center', gap: 4, children: [T(label, 11, DIM, 'semibold'), { type: 'spacer' }, T(val, 13, INK, 'bold')] },
     bar(pct, 140), T(sub, 9.5, DIM, 'medium')] });

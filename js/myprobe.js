@@ -25,25 +25,37 @@ function detailWidget(ctx, nodes, refreshAfter) {
   const n = nodes[idx];
   const month = (n.month_rx_gb || 0) + (n.month_tx_gb || 0);
   const up = n.uptime ? `${Math.floor(n.uptime / 86400)} 天 ${Math.floor(n.uptime % 86400 / 3600)} 小时` : '--';
-  const row = (label, val, pct) => ({ type: 'stack', direction: 'column', alignItems: 'start', gap: 2, children: [
-    { type: 'stack', direction: 'row', alignItems: 'center', gap: 5, children: [T(label, 11, DIM, 'semibold'), { type: 'spacer' }, T(val, 12, INK, 'bold')] },
-    bar(pct, 300),
-  ] });
-  const probes = (n.probes || []).slice(0, 3).map(pr =>
-    T(`${pr.name} ${Math.round(pr.latency_ms || 0)}ms · 丢包 ${pr.loss_pct || 0}%`, 10, DIM, 'medium'));
-  return { type: 'widget', padding: [12, 14], gap: 6, url: 'https://probe.suanran9527.com/#' + n.id, ...bg(), refreshAfter, children: [
+  const gb = b => b ? (b / 1073741824).toFixed(1) : '--';
+  const memUsed = n.mem_total ? (n.mem_total * (n.mem || 0) / 100 / 1048576).toFixed(1) : '--';
+  const memTot = n.mem_total ? (n.mem_total / 1048576).toFixed(1) : '--';
+  const diskUsed = n.disk_total ? gb(n.disk_total * (n.disk || 0) / 100) : '--';
+  const perTb = n.price && n.quota_gb ? (n.price / (n.quota_gb / 1000) / 12).toFixed(2) : null;
+  const cell = (label, val, pct, sub) => ({ type: 'stack', direction: 'column', alignItems: 'start', gap: 2, flex: 1, children: [
+    { type: 'stack', direction: 'row', alignItems: 'center', gap: 4, children: [T(label, 11, DIM, 'semibold'), { type: 'spacer' }, T(val, 13, INK, 'bold')] },
+    bar(pct, 140), T(sub, 9.5, DIM, 'medium')] });
+  const box = (a, b) => ({ type: 'stack', direction: 'column', alignItems: 'center', gap: 1, flex: 1, padding: [6, 4], borderRadius: 10, backgroundColor: '#FBE3EE', children: [T(a, 11, PINK, 'bold'), T(b, 9, DIM, 'medium')] });
+  const probes = (n.probes || []).slice(0, 3);
+  return { type: 'widget', padding: [12, 14], gap: 7, url: 'https://probe.suanran9527.com/#' + n.id, ...bg(), refreshAfter, children: [
     { type: 'stack', direction: 'row', alignItems: 'center', gap: 5, children: [
       { type: 'stack', width: 8, height: 8, borderRadius: 4, backgroundColor: n.online ? OK : BAD, children: [] },
-      T(n.name, 16, INK, 'bold'), { type: 'spacer' },
-      T(n.days_left != null ? `余期 ${n.days_left} 天` : '', 11, PINK, 'bold')] },
-    T(`在线 ${up} · ${n.cpu_cores || ''}核 · ${n.ip_country || ''} ${n.ip_isp || ''}`, 10, DIM, 'medium'),
-    row('CPU', `${(n.cpu || 0).toFixed(1)}% · 负载 ${(n.load1 || 0).toFixed(2)}`, n.cpu),
-    row('内存', `${(n.mem || 0).toFixed(1)}%`, n.mem),
-    row('硬盘', `${(n.disk || 0).toFixed(1)}%`, n.disk),
-    row('流量', `${month.toFixed(1)} / ${n.quota_gb || '--'} GB`, n.quota_gb ? month / n.quota_gb * 100 : 0),
-    T(`实时 ↓${rate(n.rx)} ↑${rate(n.tx)} · 本月 ↓${(n.month_rx_gb || 0).toFixed(1)} ↑${(n.month_tx_gb || 0).toFixed(1)} GB`, 10.5, INK, 'semibold'),
-    T(`余值 ¥${n.remain_value ?? '--'} · 到期 ${n.expire_date || '--'}${n.quota_forecast_days != null ? ` · 预计 ${n.quota_forecast_days} 天超额` : ''}`, 10.5, DIM, 'medium'),
-    ...probes,
+      T(n.name, 17, INK, 'bold'), { type: 'spacer' },
+      T(n.days_left != null ? `余期${n.days_left}天` : '', 11, PINK, 'bold')] },
+    T(`在线 ${up}${n.price ? ` · ${n.bill_cycle === 'monthly' ? '月付' : '年付'} ¥${n.price}` : ''} · ${n.cpu_cores || ''}核`, 10.5, DIM, 'medium'),
+    { type: 'stack', direction: 'row', gap: 14, children: [
+      cell('CPU', `${(n.cpu || 0).toFixed(1)}%`, n.cpu, `负载 ${(n.load1 || 0).toFixed(2)} / ${n.cpu_cores || ''}核`),
+      cell('内存', `${(n.mem || 0).toFixed(1)}%`, n.mem, `${memUsed} MB / ${memTot} MB`)] },
+    { type: 'stack', direction: 'row', gap: 14, children: [
+      cell('硬盘', `${(n.disk || 0).toFixed(1)}%`, n.disk, `${diskUsed}G / ${gb(n.disk_total)}G`),
+      cell('流量', n.quota_gb ? `${(month / n.quota_gb * 100).toFixed(1)}%` : '--', n.quota_gb ? month / n.quota_gb * 100 : 0,
+        `${month.toFixed(1)} GB / ${n.quota_gb || '--'} GB${perTb ? ` · ¥${perTb}/TB` : ''}`)] },
+    { type: 'stack', direction: 'row', gap: 8, children: [
+      box(`↓${rate(n.rx)} ↑${rate(n.tx)}`, '实时网速'),
+      box(`合计 ${month.toFixed(1)} GB`, `↑${(n.month_tx_gb || 0).toFixed(1)} ↓${(n.month_rx_gb || 0).toFixed(1)} 本月`),
+      box(n.remain_value != null ? `余值¥${n.remain_value}` : '余值 --', n.expire_date ? `到期 ${n.expire_date}` : '余值')] },
+    T('探测目标 · 广东', 11, INK, 'bold'),
+    { type: 'stack', direction: 'row', gap: 8, children: probes.map(pr =>
+      box(`${Math.round(pr.latency_ms || 0)}ms`, `${pr.name.replace('浙江', '')} 丢包${pr.loss_pct || 0}%`)) },
+    T('点任意处看完整详情 ›', 9.5, DIM, 'medium'),
   ] };
 }
 

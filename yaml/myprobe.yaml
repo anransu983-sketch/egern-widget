@@ -6,5 +6,5 @@ scriptings:
     script_url: https://raw.githubusercontent.com/anransu983-sketch/egern-widget/main/js/myprobe.js?v=3
     timeout: 30
 widgets:
-- name: MyProbe 探针
+- name: MyProbe探针v2
   script_name: MyProbe探针v2

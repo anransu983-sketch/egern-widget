@@ -563,7 +563,7 @@ function styleMode(ctx) {
 }
 
 function rootBg() {
-  return _glassMode ? {} : { backgroundGradient: bg() };
+  return _glassMode ? {} : { backgroundImage: 'https://raw.githubusercontent.com/anransu983-sketch/egern-widget/main/img/bocchi.jpg', backgroundGradient: bg() };
 }
 
 function layoutMode(ctx) {

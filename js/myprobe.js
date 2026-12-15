@@ -12,7 +12,7 @@ function rate(bps) {
   return `${Math.round(bps)}B/s`;
 }
 function bg() {
-  return { backgroundGradient: { type: 'linear', colors: ['#FFF0F6E6', '#FFD6E8E6'], startPoint: { x: 0, y: 0 }, endPoint: { x: 0, y: 1 } } };
+  return { backgroundImage: 'https://raw.githubusercontent.com/anransu983-sketch/egern-widget/main/img/bocchi.jpg', backgroundGradient: { type: 'linear', colors: ['#FFF0F6E6', '#FFD6E8E6'], startPoint: { x: 0, y: 0 }, endPoint: { x: 0, y: 1 } } };
 }
 
 function bar(pct, w = 150) {

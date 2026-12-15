@@ -99,12 +99,12 @@ env_schema:
 scriptings:
 - generic:
     name: 订阅流量v19
-    script_url: https://raw.githubusercontent.com/anransu983-sketch/egern-widget/main/js/sub-traffic-daily.js?v=21
+    script_url: https://raw.githubusercontent.com/anransu983-sketch/egern-widget/main/js/sub-traffic-daily.js?v=22
     timeout: 30
     update_interval: 3600
 - generic:
     name: MyProbe探针v19
-    script_url: https://raw.githubusercontent.com/anransu983-sketch/egern-widget/main/js/myprobe.js?v=21
+    script_url: https://raw.githubusercontent.com/anransu983-sketch/egern-widget/main/js/myprobe.js?v=22
     timeout: 30
     update_interval: 3600
 widgets:

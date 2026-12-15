@@ -83,7 +83,7 @@ env_schema:
     default_value: ''
   CARD_INDEX:
     name: 大字卡选第几条订阅
-    description: LAYOUT=card 时生效，1=圣何塞 2=英国9929 3=美西4837 4=hk-v7
+    description: LAYOUT=card 时生效，1=圣何塞 2=英国9929 3=美西4837 4=hk-v6
     default_value: '1'
   WIDGET_STYLE:
     name: 样式
@@ -116,7 +116,7 @@ widgets:
 - name: 流量卡v7-美西4837
   script_name: 订阅流量v7
   env: { LAYOUT: card, CARD_INDEX: '3' }
-- name: 流量卡v7-hk-v7
+- name: 流量卡v7-hk-v6
   script_name: 订阅流量v7
   env: { LAYOUT: card, CARD_INDEX: '4' }
 - name: MyProbe探针v7
@@ -127,7 +127,7 @@ widgets:
 - name: 探针详情-美西4837
   script_name: MyProbe探针v7
   env: { PROBE_INDEX: '2' }
-- name: 探针详情-hk-v7
+- name: 探针详情-hk-v6
   script_name: MyProbe探针v7
   env: { PROBE_INDEX: '3' }
 - name: 探针详情-圣何塞cn2

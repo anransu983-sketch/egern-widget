@@ -734,8 +734,9 @@ function subRow(s, i, barW, opts = {}) {
   const t = s.traffic;
   const p = pctLeft(t);
   const expDays = daysUntil(t.expireAt);
+  const reset = nextReset(s.resetDay);
   const cardLine = opts.cardDetail
-    ? `${fmtDate(t.expireAt)} · ${expDays == null ? '长期有效' : `剩余 ${Math.max(0, expDays)} 天`} · 剩 ${fmtBytes(t.remaining)}`
+    ? `${fmtDate(t.expireAt)} · ${expDays == null ? '长期有效' : `剩余 ${Math.max(0, expDays)} 天`}${reset ? ` · ${reset.days === 0 ? '今日重置' : `重置 ${reset.days} 天`}` : ''} · 剩 ${fmtBytes(t.remaining)}`
     : null;
   return {
     type: 'stack', direction: 'column', alignItems: 'start', gap: opts.todayInline ? 2 : 4,

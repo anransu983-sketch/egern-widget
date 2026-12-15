@@ -1252,25 +1252,25 @@ function singleCard(ctx, list) {
   const mode = String(env.CARD_MODE || '').trim().toLowerCase() === 'single' ? '单向流量' : '双向流量';
   const now = new Date();
   const stamp = `${now.getFullYear()}/${String(now.getMonth() + 1).padStart(2, '0')}/${String(now.getDate()).padStart(2, '0')} ${String(now.getHours()).padStart(2, '0')}:${String(now.getMinutes()).padStart(2, '0')}:${String(now.getSeconds()).padStart(2, '0')}`;
-  const center = (children, gap) => ({ type: 'stack', direction: 'column', alignItems: 'center', gap, children });
+  const center = (children, gap) => ({ type: 'stack', direction: 'column', alignItems: 'center', gap, flex: 1, width: 1000, children });
   if (!s.traffic) {
     return { type: 'widget', padding: 14, ...rootBg(), refreshAfter: refreshAt(ctx),
-      children: [center([T(s.name, 17, '#FFFFFF', 'bold'), T(s.error || '读取失败', 13, '#FF453A', 'semibold')], 8)] };
+      children: [center([T(s.name, 17, '#7A1F4D', 'bold'), T(s.error || '读取失败', 13, '#FF453A', 'semibold')], 8)] };
   }
   const t = s.traffic;
   return {
-    type: 'widget', padding: [16, 12], ...rootBg(), refreshAfter: refreshAt(ctx),
+    type: 'widget', padding: [16, 12], backgroundGradient: { type: 'linear', colors: ['#FFF0F6D9', '#FFD6E8D9'], startPoint: { x: 0, y: 0 }, endPoint: { x: 0, y: 1 } }, refreshAfter: refreshAt(ctx),
     children: [center([
-      T(s.name, 17, '#FFFFFF', 'bold'),
-      T(`${mode}: ${Math.round(t.total / 1024 ** 3)}GiB/月`, 13, '#FFB7D5', 'medium'),
+      T(s.name, 17, '#7A1F4D', 'bold'),
+      T(`${mode}: ${Math.round(t.total / 1024 ** 3)}GiB/月`, 13, '#C2437E', 'medium'),
       { type: 'spacer' },
       T(gib(t.used), 33, '#FF7EB6', 'bold', { minScale: 0.7 }),
       { type: 'stack', direction: 'row', alignItems: 'center', gap: 10, children: [
-        T(`↑ ${gib(t.upload)}`, 13, '#FFFFFF', 'medium', { minScale: 0.75 }),
-        T(`↓ ${gib(t.download)}`, 13, '#FFFFFF', 'medium', { minScale: 0.75 }),
+        T(`↑ ${gib(t.upload)}`, 13, '#5C4453', 'medium', { minScale: 0.75 }),
+        T(`↓ ${gib(t.download)}`, 13, '#5C4453', 'medium', { minScale: 0.75 }),
       ] },
       { type: 'spacer' },
-      T(stamp, 13, '#FFFFFF', 'medium'),
+      T(stamp, 13, '#5C4453', 'medium'),
       T(s.resetDay ? `重置日: ${s.resetDay}日` : '重置日: --', 14, '#FFD60A', 'semibold'),
     ], 5)],
   };

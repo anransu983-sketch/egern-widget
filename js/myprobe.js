@@ -87,7 +87,7 @@ export default async function (ctx) {
       ? `CPU ${Math.round(n.cpu || 0)}% · 内存 ${Math.round(n.mem || 0)}% · ↓${rate(n.rx)} ↑${rate(n.tx)}`
       : '离线';
     const line3 = `本月 ${month.toFixed(1)} GB${n.quota_gb ? ` / ${n.quota_gb} GB` : ''}${n.days_left != null ? ` · 到期 ${n.days_left} 天` : ''}`;
-    return { type: 'stack', direction: 'column', alignItems: 'start', gap: 1, children: [
+    return { type: 'stack', direction: 'column', alignItems: 'start', gap: 1, url: 'https://probe.suanran9527.com/#' + n.id, children: [
       { type: 'stack', direction: 'row', alignItems: 'center', gap: 5, children: [
         { type: 'stack', width: 7, height: 7, borderRadius: 4, backgroundColor: n.online ? OK : BAD, children: [] },
         T(n.name, 12, INK, 'semibold'), { type: 'spacer' },

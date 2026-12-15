@@ -3,7 +3,7 @@ const API = 'https://probe.suanran9527.com/api/nodes';
 const INK = '#7A1F4D', DIM = '#8A5A72', PINK = '#E5488C', OK = '#30B060', BAD = '#E5484D';
 
 function T(text, size, color, weight = 'regular', extra = {}) {
-  return { type: 'text', text: String(text), font: { size, weight }, textColor: color, maxLines: 1, minScale: 0.7, ...extra };
+  return { type: 'text', text: String(text), font: { size, weight }, textColor: color, maxLines: 1, minScale: 0.7, shadowColor: '#FFFFFFCC', shadowRadius: 3, shadowOffset: { x: 0, y: 0 }, ...extra };
 }
 function rate(bps) {
   if (!Number.isFinite(bps) || bps < 0) return '--';
@@ -92,7 +92,7 @@ async function loadBg(ctx) {
   try {
     const r = await ctx.http.get(url);
     const buf = new Uint8Array(await r.arrayBuffer());
-    if (!buf.length || buf.length > 2000000) return;
+    if (!buf.length || buf.length > 900000) return;
     let bin = '';
     for (let i = 0; i < buf.length; i += 8192) bin += String.fromCharCode.apply(null, buf.subarray(i, i + 8192));
     const mime = url.toLowerCase().includes('.png') ? 'image/png' : 'image/jpeg';

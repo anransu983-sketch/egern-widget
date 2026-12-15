@@ -94,27 +94,27 @@ env_schema:
     default_value: 'rings'
 scriptings:
 - generic:
-    name: 订阅流量v4
-    script_url: https://raw.githubusercontent.com/anransu983-sketch/egern-widget/main/js/sub-traffic-daily.js?v=4
+    name: 订阅流量v5
+    script_url: https://raw.githubusercontent.com/anransu983-sketch/egern-widget/main/js/sub-traffic-daily.js?v=5
     timeout: 30
 - generic:
     name: MyProbe探针v4
     script_url: https://raw.githubusercontent.com/anransu983-sketch/egern-widget/main/js/myprobe.js?v=5
     timeout: 30
 widgets:
-- name: 订阅流量v4（今日版）
-  script_name: 订阅流量v4
-- name: 流量卡v4-圣何塞
-  script_name: 订阅流量v4
+- name: 订阅流量v5（今日版）
+  script_name: 订阅流量v5
+- name: 流量卡v5-圣何塞
+  script_name: 订阅流量v5
   env: { LAYOUT: card, CARD_INDEX: '1' }
-- name: 流量卡v4-英国9929
-  script_name: 订阅流量v4
+- name: 流量卡v5-英国9929
+  script_name: 订阅流量v5
   env: { LAYOUT: card, CARD_INDEX: '2' }
-- name: 流量卡v4-美西4837
-  script_name: 订阅流量v4
+- name: 流量卡v5-美西4837
+  script_name: 订阅流量v5
   env: { LAYOUT: card, CARD_INDEX: '3' }
-- name: 流量卡v4-hk-v6
-  script_name: 订阅流量v4
+- name: 流量卡v5-hk-v6
+  script_name: 订阅流量v5
   env: { LAYOUT: card, CARD_INDEX: '4' }
 - name: MyProbe探针v4
   script_name: MyProbe探针v4

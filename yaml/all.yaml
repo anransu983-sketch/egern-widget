@@ -5,6 +5,7 @@ env_schema:
   CONFIG:
     name: 一键粘贴四条订阅链接
     description: 四条链接一行一条，顺序：圣何塞、英国9929、美西4837、hk-v6。粘完保存即可，下面各栏不用填。
+    default_value: ''
   SUB1_URL:
     name: 订阅1 链接
     description: 第 1 个订阅地址（必填）

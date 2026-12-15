@@ -24,36 +24,28 @@ function detailWidget(ctx, nodes, refreshAfter) {
   const idx = Math.min(nodes.length, Math.max(1, Number((ctx.env || {}).PROBE_INDEX) || 1)) - 1;
   const n = nodes[idx];
   const month = (n.month_rx_gb || 0) + (n.month_tx_gb || 0);
-  const up = n.uptime ? `${Math.floor(n.uptime / 86400)} 天 ${Math.floor(n.uptime % 86400 / 3600)} 小时` : '--';
-  const gb = b => b ? (b / 1073741824).toFixed(1) : '--';
-  const memUsed = n.mem_total ? (n.mem_total * (n.mem || 0) / 100 / 1048576).toFixed(1) : '--';
-  const memTot = n.mem_total ? (n.mem_total / 1048576).toFixed(1) : '--';
-  const diskUsed = n.disk_total ? gb(n.disk_total * (n.disk || 0) / 100) : '--';
-  const perTb = n.price && n.quota_gb ? (n.price / (n.quota_gb / 1024) / 12).toFixed(2) : null;
-  const cell = (label, val, pct, sub) => ({ type: 'stack', direction: 'column', alignItems: 'start', gap: 2, flex: 1, children: [
-    { type: 'stack', direction: 'row', alignItems: 'center', gap: 4, children: [T(label, 11, DIM, 'semibold'), { type: 'spacer' }, T(val, 13, INK, 'bold')] },
-    bar(pct, 300), T(sub, 9.5, DIM, 'medium')] });
-  const box = (a, b) => ({ type: 'stack', direction: 'column', alignItems: 'center', gap: 1, flex: 1, padding: [6, 4], borderRadius: 10, backgroundColor: '#FBE3EE', children: [T(a, 11, PINK, 'bold'), T(b, 9, DIM, 'medium')] });
-  const probes = (n.probes || []).slice(0, 3);
-  return { type: 'widget', padding: [12, 14], gap: 5, url: 'https://probe.suanran9527.com/#' + n.id, ...bg(), refreshAfter, children: [
+  const up = n.uptime ? `${Math.floor(n.uptime / 86400)}天${Math.floor(n.uptime % 86400 / 3600)}小时` : '--';
+  const memUsed = n.mem_total ? (n.mem_total * (n.mem || 0) / 100 / 1048576).toFixed(0) : '--';
+  const memTot = n.mem_total ? (n.mem_total / 1048576).toFixed(0) : '--';
+  const row = (label, val, pct, sub) => ({ type: 'stack', direction: 'column', alignItems: 'start', gap: 1, children: [
+    { type: 'stack', direction: 'row', alignItems: 'center', gap: 4, children: [
+      T(label, 11, DIM, 'semibold'), T(val, 12, INK, 'bold'), { type: 'spacer' }, T(sub, 10, DIM, 'medium')] },
+    bar(pct, 300)] });
+  const probes = (n.probes || []).slice(0, 3)
+    .map(pr => `${pr.name.replace('浙江', '')} ${Math.round(pr.latency_ms || 0)}ms 丢包${Math.round(pr.loss_pct || 0)}%`).join(' · ');
+  return { type: 'widget', padding: [10, 14], gap: 4, url: 'https://probe.suanran9527.com/#' + n.id, ...bg(), refreshAfter, children: [
     { type: 'stack', direction: 'row', alignItems: 'center', gap: 5, children: [
       { type: 'stack', width: 8, height: 8, borderRadius: 4, backgroundColor: n.online ? OK : BAD, children: [] },
-      T(n.name, 17, INK, 'bold'), { type: 'spacer' },
+      T(n.name, 16, INK, 'bold'), { type: 'spacer' },
       T(n.days_left != null ? `余期${n.days_left}天` : '', 11, PINK, 'bold')] },
-    T(`在线 ${up}${n.price ? ` · ${n.bill_cycle === 'monthly' ? '月付' : '年付'} ¥${n.price}` : ''} · ${n.cpu_cores || ''}核`, 10.5, DIM, 'medium'),
-    cell('CPU', `${(n.cpu || 0).toFixed(1)}%`, n.cpu, `负载 ${(n.load1 || 0).toFixed(2)} / ${n.cpu_cores || ''}核`),
-    cell('内存', `${(n.mem || 0).toFixed(1)}%`, n.mem, `${memUsed} MB / ${memTot} MB`),
-    cell('硬盘', `${(n.disk || 0).toFixed(1)}%`, n.disk, `${diskUsed}G / ${gb(n.disk_total)}G`),
-      cell('流量', n.quota_gb ? `${(month / n.quota_gb * 100).toFixed(1)}%` : '--', n.quota_gb ? month / n.quota_gb * 100 : 0,
-        `${month.toFixed(1)} GB / ${n.quota_gb || '--'} GB${perTb ? ` · ¥${perTb}/TB` : ''}`),
-    { type: 'stack', direction: 'row', gap: 8, children: [
-      box(`↓${rate(n.rx)} ↑${rate(n.tx)}`, '实时网速'),
-      box(`合计 ${month.toFixed(1)} GB`, `↑${(n.month_tx_gb || 0).toFixed(1)} ↓${(n.month_rx_gb || 0).toFixed(1)} 本月`),
-      box(n.remain_value != null ? `余值¥${n.remain_value}` : '余值 --', n.expire_date ? `到期 ${n.expire_date}` : '余值')] },
-    T('探测目标 · 广东', 11, INK, 'bold'),
-    { type: 'stack', direction: 'row', gap: 8, children: probes.map(pr =>
-      box(`${Math.round(pr.latency_ms || 0)}ms`, `${pr.name.replace('浙江', '')} 丢包${Math.round(pr.loss_pct || 0)}%`)) },
-    T('点任意处看完整详情 ›', 9.5, DIM, 'medium'),
+    T(`在线${up}${n.price ? ` · ${n.bill_cycle === 'monthly' ? '月付' : '年付'}¥${n.price}` : ''} · ${n.cpu_cores || ''}核 · 余值${n.remain_value != null ? '¥' + n.remain_value : '--'}`, 10.5, DIM, 'medium'),
+    row('CPU', `${(n.cpu || 0).toFixed(1)}%`, n.cpu, `负载${(n.load1 || 0).toFixed(2)}/${n.cpu_cores || ''}核`),
+    row('内存', `${(n.mem || 0).toFixed(1)}%`, n.mem, `${memUsed}/${memTot} MB`),
+    row('硬盘', `${(n.disk || 0).toFixed(1)}%`, n.disk, n.disk_total ? `${(n.disk_total * (n.disk || 0) / 100 / 1073741824).toFixed(1)}/${(n.disk_total / 1073741824).toFixed(1)}G` : ''),
+    row('流量', n.quota_gb ? `${(month / n.quota_gb * 100).toFixed(1)}%` : '--', n.quota_gb ? month / n.quota_gb * 100 : 0,
+      `${month.toFixed(1)}/${n.quota_gb || '--'} GB`),
+    T(`实时 ↓${rate(n.rx)} ↑${rate(n.tx)} · 本月 ↑${(n.month_tx_gb || 0).toFixed(1)} ↓${(n.month_rx_gb || 0).toFixed(1)} GB · 到期${n.expire_date || '--'}`, 10.5, INK, 'semibold'),
+    T(`广东 ${probes}`, 10, DIM, 'medium'),
   ] };
 }
 

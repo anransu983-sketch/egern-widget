@@ -3,7 +3,7 @@ description: 自建探针节点状态：在线数、CPU/内存、实时上下行
 scriptings:
 - generic:
     name: MyProbe探针
-    script_url: https://raw.githubusercontent.com/anransu983-sketch/egern-widget/main/js/myprobe.js?v=1
+    script_url: https://raw.githubusercontent.com/anransu983-sketch/egern-widget/main/js/myprobe.js?v=2
     timeout: 30
 widgets:
 - name: MyProbe 探针

@@ -20,7 +20,10 @@ export default async function (ctx) {
   let nodes = [], err = '';
   try {
     const r = await ctx.http.get(API, { timeout: 10000, headers: { 'User-Agent': 'Egern-MyProbe-Widget' } });
-    const body = typeof r.body === 'string' ? r.body : (r.data || '');
+    let body = '';
+    if (typeof r.text === 'function') body = await r.text();
+    else if (typeof r.body === 'string') body = r.body;
+    else if (r.data) body = typeof r.data === 'string' ? r.data : JSON.stringify(r.data);
     nodes = JSON.parse(body).nodes || [];
   } catch (e) { err = '探针接口读取失败'; }
   const refreshAfter = new Date(Date.now() + 5 * 60000).toISOString();

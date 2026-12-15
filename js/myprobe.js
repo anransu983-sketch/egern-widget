@@ -1,9 +1,9 @@
 // MyProbe 探针小组件：读 probe.suanran9527.com/api/nodes，波奇粉配色
 const API = 'https://probe.suanran9527.com/api/nodes';
-const INK = '#7A1F4D', DIM = '#8A5A72', PINK = '#E5488C', OK = '#30B060', BAD = '#E5484D';
+const INK = '#FFFFFF', DIM = '#FFE3EF', PINK = '#E5488C', OK = '#30B060', BAD = '#E5484D';
 
 function T(text, size, color, weight = 'regular', extra = {}) {
-  return { type: 'text', text: String(text), font: { size, weight }, textColor: color, maxLines: 1, minScale: 0.7, shadowColor: '#FFFFFFCC', shadowRadius: 3, shadowOffset: { x: 0, y: 0 }, ...extra };
+  return { type: 'text', text: String(text), font: { size, weight }, textColor: color, maxLines: 1, minScale: 0.7, shadowColor: '#000000B3', shadowRadius: 4, shadowOffset: { x: 0, y: 0 }, ...extra };
 }
 function rate(bps) {
   if (!Number.isFinite(bps) || bps < 0) return '--';
@@ -153,10 +153,4 @@ async function run(ctx) {
   return { type: 'widget', padding: [12, 14], gap: 7, ...bg(), refreshAfter, children: [head, ...rows] };
 }
 
-export default async function (ctx) {
-  const w = await run(ctx);
-  if (!BG || !w.children) return w;
-  return { ...w, padding: 6, gap: 0, children: [
-    { type: 'stack', direction: 'column', alignItems: 'start', gap: w.gap || 4,
-      backgroundColor: '#FFFFFFA6', borderRadius: 14, padding: [8, 10], children: w.children }] };
-}
+export default run;

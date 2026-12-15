@@ -12,7 +12,7 @@ function rate(bps) {
   return `${Math.round(bps)}B/s`;
 }
 function bg() {
-  return { backgroundColor: '#00000000' };
+  return BG ? { backgroundImage: BG } : { backgroundColor: '#00000000' };
 }
 
 function bar(pct, w = 150) {
@@ -84,7 +84,23 @@ function pageWidget(ctx, nodes, refreshAfter) {
     children: [head(title), ...rows, { type: 'spacer' }, T('上下滑切换页面 · 点开完整详情 ›', 9.5, DIM, 'medium')] };
 }
 
+
+let BG = null;
+async function loadBg(ctx) {
+  const url = ((ctx.env || {}).BG_URL || '').trim();
+  if (!url) return;
+  try {
+    const r = await ctx.http.get(url);
+    const buf = new Uint8Array(await r.arrayBuffer());
+    if (!buf.length || buf.length > 2000000) return;
+    let bin = '';
+    for (let i = 0; i < buf.length; i += 8192) bin += String.fromCharCode.apply(null, buf.subarray(i, i + 8192));
+    const mime = url.toLowerCase().includes('.png') ? 'image/png' : 'image/jpeg';
+    BG = `data:${mime};base64,` + btoa(bin);
+  } catch (e) {}
+}
 export default async function (ctx) {
+  await loadBg(ctx);
   const family = ctx.widgetFamily || 'systemMedium';
   let nodes = [], err = '';
   try {

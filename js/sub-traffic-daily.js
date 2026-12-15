@@ -563,7 +563,7 @@ function styleMode(ctx) {
 }
 
 function rootBg() {
-  return { backgroundColor: '#00000000' };
+  return BG ? { backgroundImage: BG } : { backgroundColor: '#00000000' };
 }
 
 function layoutMode(ctx) {
@@ -1259,7 +1259,7 @@ function singleCard(ctx, list) {
   }
   const t = s.traffic;
   return {
-    type: 'widget', padding: [16, 12], backgroundColor: '#00000000', refreshAfter: refreshAt(ctx),
+    type: 'widget', padding: [16, 12], ...(BG ? { backgroundImage: BG } : { backgroundColor: '#00000000' }), refreshAfter: refreshAt(ctx),
     children: [center([
       T(s.name, 17, '#7A1F4D', 'bold'),
       T(`${mode}: ${Math.round(t.total / 1024 ** 3)}GiB/月`, 13, '#C2437E', 'medium'),
@@ -1276,7 +1276,23 @@ function singleCard(ctx, list) {
   };
 }
 
+
+let BG = null;
+async function loadBg(ctx) {
+  const url = ((ctx.env || {}).BG_URL || '').trim();
+  if (!url) return;
+  try {
+    const r = await ctx.http.get(url);
+    const buf = new Uint8Array(await r.arrayBuffer());
+    if (!buf.length || buf.length > 2000000) return;
+    let bin = '';
+    for (let i = 0; i < buf.length; i += 8192) bin += String.fromCharCode.apply(null, buf.subarray(i, i + 8192));
+    const mime = url.toLowerCase().includes('.png') ? 'image/png' : 'image/jpeg';
+    BG = `data:${mime};base64,` + btoa(bin);
+  } catch (e) {}
+}
 export default async function (ctx) {
+  await loadBg(ctx);
   _glassMode = styleMode(ctx) === "glass";
   const layout = layoutMode(ctx);
   const list = await loadAll(ctx);

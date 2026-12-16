@@ -1,13 +1,13 @@
 {
-  "version": "0.1.23",
-  "versionCode": 123,
-  "downloadUrl": "https://raw.githubusercontent.com/anransu983-sketch/egern-widget/main/ranbox/releases/ranbox-mod-manager-0.1.23.zip",
+  "version": "0.1.24",
+  "versionCode": 124,
+  "downloadUrl": "https://raw.githubusercontent.com/anransu983-sketch/egern-widget/main/ranbox/releases/ranbox-mod-manager-0.1.24.zip",
   "downloadMirrors": [
-    "https://cdn.jsdelivr.net/gh/anransu983-sketch/egern-widget@main/ranbox/releases/ranbox-mod-manager-0.1.23.zip",
-    "https://gcore.jsdelivr.net/gh/anransu983-sketch/egern-widget@main/ranbox/releases/ranbox-mod-manager-0.1.23.zip"
+    "https://cdn.jsdelivr.net/gh/anransu983-sketch/egern-widget@main/ranbox/releases/ranbox-mod-manager-0.1.24.zip",
+    "https://gcore.jsdelivr.net/gh/anransu983-sketch/egern-widget@main/ranbox/releases/ranbox-mod-manager-0.1.24.zip"
   ],
-  "sha256": "f53720624e3d414824745e6dd4b0bbd51c62a08c8a68356691978ac8151ad7f9",
-  "size": 3739025,
-  "notes": "查重误伤修复：疑似组最多6个、宽概念不分组、描述重叠单独不分组，删除前二次确认列明名单（删超5个红字警告，回收站可还原）。Nexus匹配确认幂等不再刷日志。部署跳过逐个写明冲突文件与对方模组，弹窗和模组行有解决冲突入口。",
+  "sha256": "05dce3eaab5ec56d535646dfe7e693a2cdc7442618fb94fcb14cb6f287e6e090",
+  "size": 3752112,
+  "notes": "按你的 Steam 库批量加游戏拓展：新增 165 个（共 182 个内置），Nexus 专区和 Steam AppID 逐个核过，拓展页按英文名 A-Z 排序并加搜索框。星际战甲/CS2 纯联网不加，命运2/Wallpaper Engine/极限巅峰 Nexus 无专区。原有拓展补齐 Nexus 专区。",
   "publishedAt": "2026-12-17"
 }

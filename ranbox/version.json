@@ -1,13 +1,13 @@
 {
-  "version": "0.1.24",
-  "versionCode": 124,
-  "downloadUrl": "https://raw.githubusercontent.com/anransu983-sketch/egern-widget/main/ranbox/releases/ranbox-mod-manager-0.1.24.zip",
+  "version": "0.1.25",
+  "versionCode": 125,
+  "downloadUrl": "https://raw.githubusercontent.com/anransu983-sketch/egern-widget/main/ranbox/releases/ranbox-mod-manager-0.1.25.zip",
   "downloadMirrors": [
-    "https://cdn.jsdelivr.net/gh/anransu983-sketch/egern-widget@main/ranbox/releases/ranbox-mod-manager-0.1.24.zip",
-    "https://gcore.jsdelivr.net/gh/anransu983-sketch/egern-widget@main/ranbox/releases/ranbox-mod-manager-0.1.24.zip"
+    "https://cdn.jsdelivr.net/gh/anransu983-sketch/egern-widget@main/ranbox/releases/ranbox-mod-manager-0.1.25.zip",
+    "https://gcore.jsdelivr.net/gh/anransu983-sketch/egern-widget@main/ranbox/releases/ranbox-mod-manager-0.1.25.zip"
   ],
-  "sha256": "05dce3eaab5ec56d535646dfe7e693a2cdc7442618fb94fcb14cb6f287e6e090",
-  "size": 3752112,
-  "notes": "按你的 Steam 库批量加游戏拓展：新增 165 个（共 182 个内置），Nexus 专区和 Steam AppID 逐个核过，拓展页按英文名 A-Z 排序并加搜索框。星际战甲/CS2 纯联网不加，命运2/Wallpaper Engine/极限巅峰 Nexus 无专区。原有拓展补齐 Nexus 专区。",
+  "sha256": "310a34960760e76078426a5f771a4cc7d71d99371194f62cdf3ed194c45033d5",
+  "size": 3807773,
+  "notes": "借鉴星动 2.1.6 形态：游戏显示筛选（整个 Steam 库勾选）、Steam 搜索添加+配置表单、配置分享（无假社区）、下载管理、MOD 大卡片视图、备份存档、本地前置检查助手+依赖链、汉化配对、视频背景、N网找MOD 独立页、整合包清单规范；内置拓展 184（+艾尔登法环/只狼）。",
   "publishedAt": "2026-12-17"
 }

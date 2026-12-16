@@ -1,13 +1,13 @@
 {
-  "version": "0.1.19",
-  "versionCode": 119,
-  "downloadUrl": "https://raw.githubusercontent.com/anransu983-sketch/egern-widget/main/ranbox/releases/ranbox-mod-manager-0.1.19.zip",
+  "version": "0.1.20",
+  "versionCode": 120,
+  "downloadUrl": "https://raw.githubusercontent.com/anransu983-sketch/egern-widget/main/ranbox/releases/ranbox-mod-manager-0.1.20.zip",
   "downloadMirrors": [
-    "https://cdn.jsdelivr.net/gh/anransu983-sketch/egern-widget@main/ranbox/releases/ranbox-mod-manager-0.1.19.zip",
-    "https://gcore.jsdelivr.net/gh/anransu983-sketch/egern-widget@main/ranbox/releases/ranbox-mod-manager-0.1.19.zip"
+    "https://cdn.jsdelivr.net/gh/anransu983-sketch/egern-widget@main/ranbox/releases/ranbox-mod-manager-0.1.20.zip",
+    "https://gcore.jsdelivr.net/gh/anransu983-sketch/egern-widget@main/ranbox/releases/ranbox-mod-manager-0.1.20.zip"
   ],
-  "sha256": "7d994d168d9f61ad1c584b147a142aca32da52ee9af290c223470d23f6cab45a",
-  "size": 3662841,
-  "notes": "UI 布局全面改版：内容区用满宽度、大屏网格、游戏页横幅大数字、工具栏分组、分类可折叠、侧栏游戏快捷入口、设置双列分组、空状态紧凑带按钮；修窗口最小化/切后台心跳误退出。",
+  "sha256": "0bba4ebf81c515fb7afeae360712fde95701ff5675e78fdf1c59684e64fa4c90",
+  "size": 3690806,
+  "notes": "修暗潮补丁诊断误判：真查 bundle_database.data 的 patch_999 补丁标记（游戏更新冲掉补丁会红字报并可一键跑打补丁脚本）；新增 AML 接管加载检测；纳管整包不进顺序文件并行内标注。",
   "publishedAt": "2026-12-16"
 }

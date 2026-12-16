@@ -1,0 +1,9 @@
+{
+  "version": "0.1.12",
+  "versionCode": 112,
+  "downloadUrl": "https://raw.githubusercontent.com/anransu983-sketch/egern-widget/main/ranbox/releases/ranbox-mod-manager-0.1.12.zip",
+  "sha256": "2cd6c16af0114953ff1e895943a19f5e2345396635b171d1d996df53da2f7ef0",
+  "size": 6765909,
+  "notes": "更新源内置、开箱就能直接更新，不用再填地址；设置里仍可改更新源或恢复默认。含 v0.1.11 的应用内更新与日志页。",
+  "publishedAt": "2026-12-16"
+}

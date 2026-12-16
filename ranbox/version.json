@@ -1,13 +1,13 @@
 {
-  "version": "0.1.15",
-  "versionCode": 115,
-  "downloadUrl": "https://raw.githubusercontent.com/anransu983-sketch/egern-widget/main/ranbox/releases/ranbox-mod-manager-0.1.15.zip",
+  "version": "0.1.16",
+  "versionCode": 116,
+  "downloadUrl": "https://raw.githubusercontent.com/anransu983-sketch/egern-widget/main/ranbox/releases/ranbox-mod-manager-0.1.16.zip",
   "downloadMirrors": [
-    "https://cdn.jsdelivr.net/gh/anransu983-sketch/egern-widget@main/ranbox/releases/ranbox-mod-manager-0.1.15.zip",
-    "https://gcore.jsdelivr.net/gh/anransu983-sketch/egern-widget@main/ranbox/releases/ranbox-mod-manager-0.1.15.zip"
+    "https://cdn.jsdelivr.net/gh/anransu983-sketch/egern-widget@main/ranbox/releases/ranbox-mod-manager-0.1.16.zip",
+    "https://gcore.jsdelivr.net/gh/anransu983-sketch/egern-widget@main/ranbox/releases/ranbox-mod-manager-0.1.16.zip"
   ],
-  "sha256": "62ff64ef3e3a33ab6d2b0c0cd5971e06c4d1a372ac63e38bcf71a94a55f0d73b",
-  "size": 3588061,
-  "notes": "修检测更新没反应+日志页一直加载中：点检查立刻显示检查中、结果和失败原因都明说，主源 GitHub raw 不通自动切 jsDelivr 镜像（检查和下载都切），日志接口不被长任务堵、加载失败给重试。旧版通道断了可直接解压覆盖 exe，模组数据不受影响。",
+  "sha256": "ade82fd112e0b102817c33c983b5836cbb4f404bbbf693cbe5ad63e835663cd5",
+  "size": 3620307,
+  "notes": "自动匹配 Nexus ID + 查模组更新上工具栏：整合包导入没 ID 的模组按名字去 Nexus 搜索匹配（高置信自动填可撤销、相近的列候选点选确认、没搜到标未匹配，框架自动跳过，限流会停）；工具栏「查模组更新」一键查 Nexus 最新版+来源链接，有新版行内标可更新并给下载链接。没保存 API Key 会弹窗引导去设置填。",
   "publishedAt": "2026-12-16"
 }

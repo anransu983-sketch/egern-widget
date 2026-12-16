@@ -3,10 +3,11 @@
   "versionCode": 115,
   "downloadUrl": "https://raw.githubusercontent.com/anransu983-sketch/egern-widget/main/ranbox/releases/ranbox-mod-manager-0.1.15.zip",
   "downloadMirrors": [
-    "https://cdn.jsdelivr.net/gh/anransu983-sketch/egern-widget@main/ranbox/releases/ranbox-mod-manager-0.1.15.zip"
+    "https://cdn.jsdelivr.net/gh/anransu983-sketch/egern-widget@main/ranbox/releases/ranbox-mod-manager-0.1.15.zip",
+    "https://gcore.jsdelivr.net/gh/anransu983-sketch/egern-widget@main/ranbox/releases/ranbox-mod-manager-0.1.15.zip"
   ],
-  "sha256": "9b95f5b4ddd954254435b348f1dd7e85a5bb98048e0d2578e38c3160c6a4e37e",
-  "size": 3586878,
+  "sha256": "a22b6adc4b9fa45d1329303c6366f18c16501b216e04484aea878484f545ae29",
+  "size": 3587477,
   "notes": "修检测更新没反应：点检查立刻显示检查中、结果和失败原因都明说；主源 GitHub raw 不通自动切 jsDelivr 镜像（检查和下载都切）；失败不再压自动检查一整天。旧版通道断了可直接解压覆盖 exe。",
   "publishedAt": "2026-12-16"
 }

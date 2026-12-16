@@ -1,13 +1,13 @@
 {
-  "version": "0.1.16",
-  "versionCode": 116,
-  "downloadUrl": "https://raw.githubusercontent.com/anransu983-sketch/egern-widget/main/ranbox/releases/ranbox-mod-manager-0.1.16.zip",
+  "version": "0.1.17",
+  "versionCode": 117,
+  "downloadUrl": "https://raw.githubusercontent.com/anransu983-sketch/egern-widget/main/ranbox/releases/ranbox-mod-manager-0.1.17.zip",
   "downloadMirrors": [
-    "https://cdn.jsdelivr.net/gh/anransu983-sketch/egern-widget@main/ranbox/releases/ranbox-mod-manager-0.1.16.zip",
-    "https://gcore.jsdelivr.net/gh/anransu983-sketch/egern-widget@main/ranbox/releases/ranbox-mod-manager-0.1.16.zip"
+    "https://cdn.jsdelivr.net/gh/anransu983-sketch/egern-widget@main/ranbox/releases/ranbox-mod-manager-0.1.17.zip",
+    "https://gcore.jsdelivr.net/gh/anransu983-sketch/egern-widget@main/ranbox/releases/ranbox-mod-manager-0.1.17.zip"
   ],
-  "sha256": "ade82fd112e0b102817c33c983b5836cbb4f404bbbf693cbe5ad63e835663cd5",
-  "size": 3620307,
-  "notes": "自动匹配 Nexus ID + 查模组更新上工具栏：整合包导入没 ID 的模组按名字去 Nexus 搜索匹配（高置信自动填可撤销、相近的列候选点选确认、没搜到标未匹配，框架自动跳过，限流会停）；工具栏「查模组更新」一键查 Nexus 最新版+来源链接，有新版行内标可更新并给下载链接。没保存 API Key 会弹窗引导去设置填。",
+  "sha256": "51686ef9debc4b0d37e32c921c7215b771ed1eb1e71eaccc3e8b37fe3dc24e07",
+  "size": 3638540,
+  "notes": "修 Nexus 搜索 422：自动匹配和搜模组改走 Nexus 官方 GraphQL 接口（已实测能搜到暗潮模组），上一版 110 个模组全报 422 的问题修好了，更新后重新点一次自动匹配即可；Nexus 报错显示具体原因，不再只报状态码。",
   "publishedAt": "2026-12-16"
 }

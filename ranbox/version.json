@@ -1,13 +1,13 @@
 {
-  "version": "0.1.17",
-  "versionCode": 117,
-  "downloadUrl": "https://raw.githubusercontent.com/anransu983-sketch/egern-widget/main/ranbox/releases/ranbox-mod-manager-0.1.17.zip",
+  "version": "0.1.18",
+  "versionCode": 118,
+  "downloadUrl": "https://raw.githubusercontent.com/anransu983-sketch/egern-widget/main/ranbox/releases/ranbox-mod-manager-0.1.18.zip",
   "downloadMirrors": [
-    "https://cdn.jsdelivr.net/gh/anransu983-sketch/egern-widget@main/ranbox/releases/ranbox-mod-manager-0.1.17.zip",
-    "https://gcore.jsdelivr.net/gh/anransu983-sketch/egern-widget@main/ranbox/releases/ranbox-mod-manager-0.1.17.zip"
+    "https://cdn.jsdelivr.net/gh/anransu983-sketch/egern-widget@main/ranbox/releases/ranbox-mod-manager-0.1.18.zip",
+    "https://gcore.jsdelivr.net/gh/anransu983-sketch/egern-widget@main/ranbox/releases/ranbox-mod-manager-0.1.18.zip"
   ],
-  "sha256": "51686ef9debc4b0d37e32c921c7215b771ed1eb1e71eaccc3e8b37fe3dc24e07",
-  "size": 3638540,
-  "notes": "修 Nexus 搜索 422：自动匹配和搜模组改走 Nexus 官方 GraphQL 接口（已实测能搜到暗潮模组），上一版 110 个模组全报 422 的问题修好了，更新后重新点一次自动匹配即可；Nexus 报错显示具体原因，不再只报状态码。",
+  "sha256": "3febf561ddde954ba4acf647658fe7aad619581d8cad1d7f005d108f0117983d",
+  "size": 3678465,
+  "notes": "模组应用内更新（nxm 协议）：设置页注册 nxm 后，点模组「更新」免费账号打开 Nexus 文件页点一次 Mod Manager Download 即自动下载覆盖更新（旧版进回收站），Premium 直接下载；搜模组可应用内下载；修 Healthbars 版本号显示 vsee-files。",
   "publishedAt": "2026-12-16"
 }

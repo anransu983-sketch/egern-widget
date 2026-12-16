@@ -1,9 +1,12 @@
 {
-  "version": "0.1.14",
-  "versionCode": 114,
-  "downloadUrl": "https://raw.githubusercontent.com/anransu983-sketch/egern-widget/main/ranbox/releases/ranbox-mod-manager-0.1.14.zip",
-  "sha256": "6e652fcf8f59abfe0919795183b63572fd9946632a2ec0a353c779a4db4bb3f1",
-  "size": 3581656,
-  "notes": "修 Nexus Key 保存没反应：保存必有提示、自动向 Nexus 验证显示用户名/会员、无效或失败写清原因；设置页其他保存失败也提示；重复双击只开已有窗口，不再多开覆盖配置。",
+  "version": "0.1.15",
+  "versionCode": 115,
+  "downloadUrl": "https://raw.githubusercontent.com/anransu983-sketch/egern-widget/main/ranbox/releases/ranbox-mod-manager-0.1.15.zip",
+  "downloadMirrors": [
+    "https://cdn.jsdelivr.net/gh/anransu983-sketch/egern-widget@main/ranbox/releases/ranbox-mod-manager-0.1.15.zip"
+  ],
+  "sha256": "9b95f5b4ddd954254435b348f1dd7e85a5bb98048e0d2578e38c3160c6a4e37e",
+  "size": 3586878,
+  "notes": "修检测更新没反应：点检查立刻显示检查中、结果和失败原因都明说；主源 GitHub raw 不通自动切 jsDelivr 镜像（检查和下载都切）；失败不再压自动检查一整天。旧版通道断了可直接解压覆盖 exe。",
   "publishedAt": "2026-12-16"
 }

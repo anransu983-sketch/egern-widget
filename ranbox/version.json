@@ -1,13 +1,13 @@
 {
-  "version": "0.1.21",
-  "versionCode": 121,
-  "downloadUrl": "https://raw.githubusercontent.com/anransu983-sketch/egern-widget/main/ranbox/releases/ranbox-mod-manager-0.1.21.zip",
+  "version": "0.1.22",
+  "versionCode": 122,
+  "downloadUrl": "https://raw.githubusercontent.com/anransu983-sketch/egern-widget/main/ranbox/releases/ranbox-mod-manager-0.1.22.zip",
   "downloadMirrors": [
-    "https://cdn.jsdelivr.net/gh/anransu983-sketch/egern-widget@main/ranbox/releases/ranbox-mod-manager-0.1.21.zip",
-    "https://gcore.jsdelivr.net/gh/anransu983-sketch/egern-widget@main/ranbox/releases/ranbox-mod-manager-0.1.21.zip"
+    "https://cdn.jsdelivr.net/gh/anransu983-sketch/egern-widget@main/ranbox/releases/ranbox-mod-manager-0.1.22.zip",
+    "https://gcore.jsdelivr.net/gh/anransu983-sketch/egern-widget@main/ranbox/releases/ranbox-mod-manager-0.1.22.zip"
   ],
-  "sha256": "06861f2214305078e38f5e96981586b96a16dad376398a94971fb0cb17a4675e",
-  "size": 3704331,
-  "notes": "心跳退出彻底修：只认明确关窗信号，隐藏/最小化/全屏玩游戏再久也不误退；新增压缩包合集（zip套zip）导入：汇总列出内层包、解析Nexus名/ID/版本、重复默认只勾最新、AML警告默认不勾、DMF/DML认框架。",
+  "sha256": "ce29c3a4ee881fd3e979d2b3fca17722298a9a8315424d169867aad68d60c0df",
+  "size": 3731905,
+  "notes": "更新后不再双窗口：新版接管旧端口令牌、复用同一窗口原地刷新，已有窗口时双击 exe 只聚焦不新开。新增模组查重：硬重复与疑似功能接近分组，推荐保留最近更新+下载量综合最高，逐组禁用/删除其余或整组忽略。",
   "publishedAt": "2026-12-16"
 }

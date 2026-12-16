@@ -1,13 +1,13 @@
 {
-  "version": "0.1.20",
-  "versionCode": 120,
-  "downloadUrl": "https://raw.githubusercontent.com/anransu983-sketch/egern-widget/main/ranbox/releases/ranbox-mod-manager-0.1.20.zip",
+  "version": "0.1.21",
+  "versionCode": 121,
+  "downloadUrl": "https://raw.githubusercontent.com/anransu983-sketch/egern-widget/main/ranbox/releases/ranbox-mod-manager-0.1.21.zip",
   "downloadMirrors": [
-    "https://cdn.jsdelivr.net/gh/anransu983-sketch/egern-widget@main/ranbox/releases/ranbox-mod-manager-0.1.20.zip",
-    "https://gcore.jsdelivr.net/gh/anransu983-sketch/egern-widget@main/ranbox/releases/ranbox-mod-manager-0.1.20.zip"
+    "https://cdn.jsdelivr.net/gh/anransu983-sketch/egern-widget@main/ranbox/releases/ranbox-mod-manager-0.1.21.zip",
+    "https://gcore.jsdelivr.net/gh/anransu983-sketch/egern-widget@main/ranbox/releases/ranbox-mod-manager-0.1.21.zip"
   ],
-  "sha256": "0bba4ebf81c515fb7afeae360712fde95701ff5675e78fdf1c59684e64fa4c90",
-  "size": 3690806,
-  "notes": "修暗潮补丁诊断误判：真查 bundle_database.data 的 patch_999 补丁标记（游戏更新冲掉补丁会红字报并可一键跑打补丁脚本）；新增 AML 接管加载检测；纳管整包不进顺序文件并行内标注。",
+  "sha256": "06861f2214305078e38f5e96981586b96a16dad376398a94971fb0cb17a4675e",
+  "size": 3704331,
+  "notes": "心跳退出彻底修：只认明确关窗信号，隐藏/最小化/全屏玩游戏再久也不误退；新增压缩包合集（zip套zip）导入：汇总列出内层包、解析Nexus名/ID/版本、重复默认只勾最新、AML警告默认不勾、DMF/DML认框架。",
   "publishedAt": "2026-12-16"
 }

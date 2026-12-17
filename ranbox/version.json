@@ -1,13 +1,13 @@
 {
-  "version": "0.1.26",
-  "versionCode": 126,
-  "downloadUrl": "https://raw.githubusercontent.com/anransu983-sketch/egern-widget/main/ranbox/releases/ranbox-mod-manager-0.1.26.zip",
+  "version": "0.1.27",
+  "versionCode": 127,
+  "downloadUrl": "https://raw.githubusercontent.com/anransu983-sketch/egern-widget/main/ranbox/releases/ranbox-mod-manager-0.1.27.zip",
   "downloadMirrors": [
-    "https://cdn.jsdelivr.net/gh/anransu983-sketch/egern-widget@main/ranbox/releases/ranbox-mod-manager-0.1.26.zip",
-    "https://gcore.jsdelivr.net/gh/anransu983-sketch/egern-widget@main/ranbox/releases/ranbox-mod-manager-0.1.26.zip"
+    "https://cdn.jsdelivr.net/gh/anransu983-sketch/egern-widget@main/ranbox/releases/ranbox-mod-manager-0.1.27.zip",
+    "https://gcore.jsdelivr.net/gh/anransu983-sketch/egern-widget@main/ranbox/releases/ranbox-mod-manager-0.1.27.zip"
   ],
-  "sha256": "20a8fc50e56e3bb64f81a686dd4609e6713ce0f501cb390b5fa06103e60a4bc7",
-  "size": 3842348,
-  "notes": "v0.1.25 发版后自查修复：封面/视频背景超限不再截断假报成功；N网找MOD 搜索不再卡住整个程序；显示筛选计数按实际显示；配置分享导入真更新拓展并防同名误匹配；存档/清除类保存失败不再静默。无新功能。",
+  "sha256": "9a7f2a20ea874f6176ce19d8a871dfb1cdfe6ba51a6e625ebddddb7c3fbc3af0",
+  "size": 3868671,
+  "notes": "两份复核 P0+P1 全修：配置导入不再换更新源/路径先确认/重复ID拒绝；存档链接目录真备份、空备份报错；查更新不占全局锁；单开单关同步顺序文件；nxm/更新防双开；硬链接失败不丢原文件；撤回前验文件被游戏改过会先问；覆盖导入新版先落盘再回收旧版；回收站/保存失败不再假成功；批量删除强制时光机快照；7z/rar 解压前预检；更新保留一代回滚、健康确认后才删旧版。",
   "publishedAt": "2026-12-17"
 }

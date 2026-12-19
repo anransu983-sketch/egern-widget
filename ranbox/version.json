@@ -1,13 +1,13 @@
 {
-  "version": "0.1.27",
-  "versionCode": 127,
-  "downloadUrl": "https://raw.githubusercontent.com/anransu983-sketch/egern-widget/main/ranbox/releases/ranbox-mod-manager-0.1.27.zip",
+  "version": "0.1.28",
+  "versionCode": 128,
+  "downloadUrl": "https://raw.githubusercontent.com/anransu983-sketch/egern-widget/main/ranbox/releases/ranbox-mod-manager-0.1.28.zip",
   "downloadMirrors": [
-    "https://cdn.jsdelivr.net/gh/anransu983-sketch/egern-widget@main/ranbox/releases/ranbox-mod-manager-0.1.27.zip",
-    "https://gcore.jsdelivr.net/gh/anransu983-sketch/egern-widget@main/ranbox/releases/ranbox-mod-manager-0.1.27.zip"
+    "https://cdn.jsdelivr.net/gh/anransu983-sketch/egern-widget@main/ranbox/releases/ranbox-mod-manager-0.1.28.zip",
+    "https://gcore.jsdelivr.net/gh/anransu983-sketch/egern-widget@main/ranbox/releases/ranbox-mod-manager-0.1.28.zip"
   ],
-  "sha256": "9a7f2a20ea874f6176ce19d8a871dfb1cdfe6ba51a6e625ebddddb7c3fbc3af0",
-  "size": 3868671,
-  "notes": "两份复核 P0+P1 全修：配置导入不再换更新源/路径先确认/重复ID拒绝；存档链接目录真备份、空备份报错；查更新不占全局锁；单开单关同步顺序文件；nxm/更新防双开；硬链接失败不丢原文件；撤回前验文件被游戏改过会先问；覆盖导入新版先落盘再回收旧版；回收站/保存失败不再假成功；批量删除强制时光机快照；7z/rar 解压前预检；更新保留一代回滚、健康确认后才删旧版。",
-  "publishedAt": "2026-12-17"
+  "sha256": "33028cb704eae51dd4d9070d54b830c30d721f54b2de40b7213ee7c34a9de0f0",
+  "size": 3885890,
+  "notes": "借鉴 mayflyMods 四件：下载先查 Nexus 前置依赖、没装的勾选排队一起下（免费账号逐个点 Mod Manager Download，Premium 直连）；文件智能分组主文件默认选中、旧版归档折叠；模组清单导出/导入只下缺的；新建拓展规则模拟预览+AI 提示词生成规则。",
+  "publishedAt": "2026-12-19"
 }

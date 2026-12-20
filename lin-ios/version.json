@@ -1,8 +1,8 @@
 {
-  "version": "0.2.0",
-  "build": 3,
-  "notes": "播放器增强：手势（双击快进/横滑拖进度/竖滑亮度音量/长按2倍速）、画中画、后台播放+锁屏控制、播放中选集、切线路/切资源版本保进度、定时关闭、手动标记片头片尾、播放模式。折纸自动伪装 CapyPlayer UA（其他服不变）。新增应用内检查更新。",
-  "ipa_url": "https://raw.githubusercontent.com/anransu983-sketch/egern-widget/main/lin-ios/releases/lin-ios-0.2.0-unsigned.ipa",
-  "sha256": "824bc098fdceefc8391374f74849b8822ba87e46f4602698fa0538f911b9b602",
-  "size": 21597435
+  "version": "0.3.0",
+  "build": 4,
+  "notes": "新增统计页（观看时长/完播/连续观看/类型占比/TOP排行，按真实播放记录统计）和网络与代理页（自定义 UA、线路连通性测速、清缓存）。",
+  "ipa_url": "https://raw.githubusercontent.com/anransu983-sketch/egern-widget/main/lin-ios/releases/lin-ios-0.3.0-unsigned.ipa",
+  "sha256": "bbcb669331edd123ef73f36107f4b78eb4dc7432717ff234ab19a88564049fc4",
+  "size": 21673070
 }

@@ -1,8 +1,8 @@
 {
-  "version": "0.3.1",
-  "build": 5,
-  "notes": "隐藏线路地址/IP、用户名、密码与令牌：设置列表和编辑页默认打码（眼睛开关临时显示），测速结果不显示地址，诊断日志与错误提示自动脱敏。",
-  "ipa_url": "https://raw.githubusercontent.com/anransu983-sketch/egern-widget/main/lin-ios/releases/lin-ios-0.3.1-unsigned.ipa",
-  "sha256": "742547b51a6d5e5527b55dc30fb0207bf163cc4b9a49a5e1dffd39f2e9de8885",
-  "size": 21687993
+  "version": "0.4.0",
+  "build": 6,
+  "notes": "暗色沉浸主题：全 App 换 Rex 风格深色底+暖金强调色，首页大图卡、播放器新控件（玻璃胶囊顶栏、中央播放簇、右侧快捷列）、详情页 backdrop 渐隐、统计空状态单卡引导。线路打码与日志脱敏保留。",
+  "ipa_url": "https://raw.githubusercontent.com/anransu983-sketch/egern-widget/main/lin-ios/releases/lin-ios-0.4.0-unsigned.ipa",
+  "sha256": "45b422786ceb3d7e593219e916f6dfd53373a5de2b41bf2deacb0ab0b4cc1237",
+  "size": 21777791
 }

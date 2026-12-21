@@ -1,9 +1,9 @@
 {
-  "version": "0.9.0",
-  "build": 11,
-  "ipa_url": "https://raw.githubusercontent.com/anransu983-sketch/egern-widget/main/lin-ios/releases/lin-ios-0.9.0-unsigned.ipa",
-  "ipaUrl": "https://raw.githubusercontent.com/anransu983-sketch/egern-widget/main/lin-ios/releases/lin-ios-0.9.0-unsigned.ipa",
-  "size": 28491217,
-  "sha256": "71edf1f8cb6d1f1825b9d0dea7b27f77599f4d710d54f07eca5803de7c5d9466",
-  "notes": "MPV 第二引擎（libmpv 0.41，ASS 特效字幕 libass 渲染、Anime4K 超分按源分级、自定义 mpv 配置）；设置→播放或播放器菜单切引擎保进度，默认仍 VLC，起播失败可自动兜底（设置里开）。MPV 下画中画不可用，AI 字幕抽音仍走 VLC。"
+  "version": "0.10.0",
+  "build": 12,
+  "ipa_url": "https://raw.githubusercontent.com/anransu983-sketch/egern-widget/main/lin-ios/releases/lin-ios-0.10.0-unsigned.ipa",
+  "ipaUrl": "https://raw.githubusercontent.com/anransu983-sketch/egern-widget/main/lin-ios/releases/lin-ios-0.10.0-unsigned.ipa",
+  "size": 28500966,
+  "sha256": "3aed4e511366e3720c3cfdb117518c4c6d9864a94de1082a148d07d125151982",
+  "notes": "播放画幅四档（与安卓琳同口径）：适应＝裁边满屏无黑边（竖屏自动完整）、填充＝拉伸满屏、完整＝全画面留黑边、智能＝微放大去黑边最多裁一成。VLC/MPV 双引擎都支持，播放器菜单或设置→播放切换，即时生效。"
 }

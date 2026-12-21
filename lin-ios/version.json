@@ -1,8 +1,9 @@
 {
-  "version": "0.7.0",
-  "build": 9,
-  "notes": "四件：桌面/锁屏小组件（继续观看，深链续播；需签名带 App Group 权益、主 App 与扩展同签）；灵动岛/锁屏实时活动（播放进度与状态）；快捷指令（继续观看/搜索影片/切换服务器/检查新集）；媒体徽章文字芯片（详情/播放器/媒体信息，设置可开关，图形徽章包未接）。",
-  "ipaUrl": "https://raw.githubusercontent.com/anransu983-sketch/egern-widget/main/lin-ios/releases/lin-ios-0.7.0-unsigned.ipa",
-  "sha256": "efdb50a6725614378999e658f7628c84d6c52d1f53cf0fdedd51ad2e6d43f9a9",
-  "size": 22605064
+  "version": "0.8.0",
+  "build": 10,
+  "ipa_url": "https://raw.githubusercontent.com/anransu983-sketch/egern-widget/main/lin-ios/releases/lin-ios-0.8.0-unsigned.ipa",
+  "ipaUrl": "https://raw.githubusercontent.com/anransu983-sketch/egern-widget/main/lin-ios/releases/lin-ios-0.8.0-unsigned.ipa",
+  "size": 23187578,
+  "sha256": "4bfb52a032d5691668eaf7e3d5e92d36e734230f6c4da69226fc8ada0819a6ef",
+  "notes": "四件：反代流量面板（四条线今日/本月/配额/在线观看，令牌逐台填存钥匙串）；聚合弹幕（官方弹弹play/夏天聚合/自定义源，自动匹配+手动选集，热力图与屏蔽词）；Whisper AI 字幕（tiny/base 模型按需下载校验，超前抽音本地识别，播放器菜单开启）；图形徽章包（兼容社区包格式，预置 xinyue 默认包，详情/播放器图形优先、文字芯片回退）。"
 }

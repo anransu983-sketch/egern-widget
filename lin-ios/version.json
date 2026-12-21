@@ -1,9 +1,9 @@
 {
-  "version": "0.8.0",
-  "build": 10,
-  "ipa_url": "https://raw.githubusercontent.com/anransu983-sketch/egern-widget/main/lin-ios/releases/lin-ios-0.8.0-unsigned.ipa",
-  "ipaUrl": "https://raw.githubusercontent.com/anransu983-sketch/egern-widget/main/lin-ios/releases/lin-ios-0.8.0-unsigned.ipa",
-  "size": 23187578,
-  "sha256": "4bfb52a032d5691668eaf7e3d5e92d36e734230f6c4da69226fc8ada0819a6ef",
-  "notes": "四件：反代流量面板（四条线今日/本月/配额/在线观看，令牌逐台填存钥匙串）；聚合弹幕（官方弹弹play/夏天聚合/自定义源，自动匹配+手动选集，热力图与屏蔽词）；Whisper AI 字幕（tiny/base 模型按需下载校验，超前抽音本地识别，播放器菜单开启）；图形徽章包（兼容社区包格式，预置 xinyue 默认包，详情/播放器图形优先、文字芯片回退）。"
+  "version": "0.9.0",
+  "build": 11,
+  "ipa_url": "https://raw.githubusercontent.com/anransu983-sketch/egern-widget/main/lin-ios/releases/lin-ios-0.9.0-unsigned.ipa",
+  "ipaUrl": "https://raw.githubusercontent.com/anransu983-sketch/egern-widget/main/lin-ios/releases/lin-ios-0.9.0-unsigned.ipa",
+  "size": 28491217,
+  "sha256": "71edf1f8cb6d1f1825b9d0dea7b27f77599f4d710d54f07eca5803de7c5d9466",
+  "notes": "MPV 第二引擎（libmpv 0.41，ASS 特效字幕 libass 渲染、Anime4K 超分按源分级、自定义 mpv 配置）；设置→播放或播放器菜单切引擎保进度，默认仍 VLC，起播失败可自动兜底（设置里开）。MPV 下画中画不可用，AI 字幕抽音仍走 VLC。"
 }

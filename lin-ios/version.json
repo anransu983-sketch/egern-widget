@@ -1,8 +1,8 @@
 {
-  "version": "0.4.0",
-  "build": 6,
-  "notes": "暗色沉浸主题：全 App 换 Rex 风格深色底+暖金强调色，首页大图卡、播放器新控件（玻璃胶囊顶栏、中央播放簇、右侧快捷列）、详情页 backdrop 渐隐、统计空状态单卡引导。线路打码与日志脱敏保留。",
-  "ipa_url": "https://raw.githubusercontent.com/anransu983-sketch/egern-widget/main/lin-ios/releases/lin-ios-0.4.0-unsigned.ipa",
-  "sha256": "45b422786ceb3d7e593219e916f6dfd53373a5de2b41bf2deacb0ab0b4cc1237",
-  "size": 21777791
+  "version": "0.5.0",
+  "build": 7,
+  "notes": "按 Rex 全套重做：浅薰衣草渐变+白圆角卡、悬浮胶囊底栏（发现/我的/资源库/设置+搜索圆钮）、首页全幅 Hero 轮播（预告默认仅 Wi-Fi）+继续观看横卡+模块可编辑、「我的」周历/热力格/待看票根/本月观影/TOP/类型分布、资源库服务器卡真计数、设置空间占用+四宫格、详情大图+收藏/待看/演职/类似作品、聚合搜索四服一起找。修起播黑屏（海报+加载阶段+预加载）、退出播放进度刷新、统计口径对不上。线路打码、折纸 UA 规则不变。AI 字幕与剧集提醒未接，已在设置里标明。",
+  "ipa_url": "https://raw.githubusercontent.com/anransu983-sketch/egern-widget/main/lin-ios/releases/lin-ios-0.5.0-unsigned.ipa",
+  "sha256": "eda921975b1657a10903c9e564e0031f51e95dcce4b7ddd6026e9c6395c5465a",
+  "size": 22145250
 }

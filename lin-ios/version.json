@@ -1,8 +1,8 @@
 {
-  "version": "0.5.0",
-  "build": 7,
-  "notes": "按 Rex 全套重做：浅薰衣草渐变+白圆角卡、悬浮胶囊底栏（发现/我的/资源库/设置+搜索圆钮）、首页全幅 Hero 轮播（预告默认仅 Wi-Fi）+继续观看横卡+模块可编辑、「我的」周历/热力格/待看票根/本月观影/TOP/类型分布、资源库服务器卡真计数、设置空间占用+四宫格、详情大图+收藏/待看/演职/类似作品、聚合搜索四服一起找。修起播黑屏（海报+加载阶段+预加载）、退出播放进度刷新、统计口径对不上。线路打码、折纸 UA 规则不变。AI 字幕与剧集提醒未接，已在设置里标明。",
-  "ipa_url": "https://raw.githubusercontent.com/anransu983-sketch/egern-widget/main/lin-ios/releases/lin-ios-0.5.0-unsigned.ipa",
-  "sha256": "eda921975b1657a10903c9e564e0031f51e95dcce4b7ddd6026e9c6395c5465a",
-  "size": 22145250
+  "version": "0.6.0",
+  "build": 8,
+  "notes": "推荐批：剧集提醒接通（本地通知+后台刷新，时机由 iOS 决定）；分段自动跳按安卓琳整套移植（手动→TMDB跨服→原生→指纹学习→AniSkip→IntroDB→TheOtherDB，武装门/跨越门/seek回读/撤销）；备份导出（含令牌勿外传）与安卓备份互通导入；详情本地评分+我的在追模块；双字幕（副轨外挂解析层）+字幕样式/偏移按剧记忆。",
+  "ipaUrl": "https://raw.githubusercontent.com/anransu983-sketch/egern-widget/main/lin-ios/releases/lin-ios-0.6.0-unsigned.ipa",
+  "sha256": "eb5d9c317b9f3b24f6c6f4536e5bca460fc658ce9dd6618c71f475e23a71df07",
+  "size": 22427350
 }

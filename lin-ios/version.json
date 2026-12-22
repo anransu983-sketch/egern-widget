@@ -1,9 +1,8 @@
 {
-  "version": "0.10.7",
-  "build": 19,
-  "ipa_url": "https://raw.githubusercontent.com/anransu983-sketch/lin-ios-releases/main/releases/lin-ios-0.10.7-unsigned.ipa",
-  "ipaUrl": "https://raw.githubusercontent.com/anransu983-sketch/lin-ios-releases/main/releases/lin-ios-0.10.7-unsigned.ipa",
-  "size": 29994301,
-  "sha256": "46bc2bdcbd0db49dd04007a456c1ce7e25a87359109d71109f8da92d912d15a1",
-  "notes": "发现页 Hero 氛围渐变过渡，继续观看衔接更顺；全仓 bug 审计修复：选集下一集、退出播放切集、MPV 代理串集、观影环境过滤、备份漏键、豆瓣错配、弹幕串剧等。"
+  "version": "0.10.8",
+  "build": 20,
+  "notes": "设置页布局调整：检查更新并入应用卡、备份与导入下移；记录页借鉴安卓琳：月份横幅、海报日历、最近观看。",
+  "ipa_url": "https://raw.githubusercontent.com/anransu983-sketch/lin-ios-releases/main/releases/lin-ios-0.10.8-unsigned.ipa",
+  "sha256": "940470c7154eed626c9c326a43e2574a5f843c7d3282aa3595dc83dddf494728",
+  "size": 30049097
 }

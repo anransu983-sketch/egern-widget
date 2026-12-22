@@ -1,8 +1,8 @@
 {
-  "version": "0.10.9",
-  "build": 21,
-  "notes": "记录页修复（滚动重影/最近观看去重/海报回填/年份千分位）；新增模块中心（TMDB/动漫数据/自定义弹幕/智能搜索，TMDB/OMDb key 页内填写验证）；发现页新增高分剧集/高分电影/分类浏览/热门人物；数据与资源页（聚合搜索/数据源计数/选源排序/元数据语言）；环境 PIN 解锁；更新红点持久化。",
-  "ipa_url": "https://raw.githubusercontent.com/anransu983-sketch/lin-ios-releases/main/releases/lin-ios-0.10.9-unsigned.ipa",
-  "sha256": "11b03306e85db15a32fb32e4672d43d3845faa00768db58598d3b5167a2804ee",
-  "size": 30226367
+  "version": "0.10.10",
+  "build": 22,
+  "notes": "路线图补齐：TMDB 正在热映/播出/趋势/平台/公司模块、资源库分组、外观模式（跟随系统/浅/深）、下一集预缓冲本地文件、跳过提醒/取消保留按钮/章节关键词跳过、音频首选语言、播放器按钮显隐/双击动作/滑动锁定、提醒默认时间、线路反代地址、AI字幕系统翻译（iOS 18+）；MPV 崩溃守卫与诊断（引擎/代理/首帧，失败自动回退）、日志落盘 Documents 按天保留7天可导出。",
+  "ipa_url": "https://raw.githubusercontent.com/anransu983-sketch/lin-ios-releases/main/releases/lin-ios-0.10.10-unsigned.ipa",
+  "sha256": "6c1220c1336981f6498d3825c09febed78645dc57d02d1a124ad23469659cc77",
+  "size": 30389612
 }

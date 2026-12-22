@@ -1,8 +1,8 @@
 {
-  "version": "0.10.15",
-  "build": 27,
-  "notes": "MPV 改 vo=gpu 治闪退；评分年份/搜索防抖/首页缓存/集列表缓存修复；更多面板功能模块网格长按拖排、弹幕图标常驻精致化、弹幕源全名胶囊；Libra 顺延批：轮播来源/模块样式/图标库/字幕HDR/下载选项/反代添加/个人数据ZIP/缓存上限/手势细项；发现页玻璃服务器胶囊。",
-  "ipa_url": "https://raw.githubusercontent.com/anransu983-sketch/lin-ios-releases/main/releases/lin-ios-0.10.15-unsigned.ipa",
-  "sha256": "00c26df5ecfaa72bc79a2dfac06cffd819e9b048425d542900742045b66260bf",
-  "size": 31000102
+  "version": "0.10.16",
+  "build": 28,
+  "notes": "MPV 保守档+实验开关、崩溃抓取、预告片解析、反代面板四tab",
+  "ipa_url": "https://raw.githubusercontent.com/anransu983-sketch/lin-ios-releases/main/releases/lin-ios-0.10.16-unsigned.ipa",
+  "sha256": "eaf9b49d418ddd783d9070202bb9f854b6660213a170e17e76bca95767663830",
+  "size": 31003860
 }

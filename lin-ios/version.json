@@ -1,8 +1,8 @@
 {
-  "version": "0.10.13",
-  "build": 25,
-  "notes": "反代流量页形状语言重做：汇总仪表弧+大数字、节点卡大圆角+内嵌分组+胶囊标签、细柱渐变柱状图、滚动重影修复",
-  "ipa_url": "https://raw.githubusercontent.com/anransu983-sketch/lin-ios-releases/main/releases/lin-ios-0.10.13-unsigned.ipa",
-  "sha256": "b72d995bee2b8eb3b0845131f355534645ee476236c72b258d316c3b3600cf8f",
-  "size": 30441049
+  "version": "0.10.14",
+  "build": 26,
+  "notes": "反代面板可点击互动；发现页页面管理与片单广场、Hero 多源评分；墨云阁弹幕聚合源；保号提醒、聚合海报墙、离线下载、音量保护；Libra 地区热播/Top250/即将上映模块。",
+  "ipa_url": "https://raw.githubusercontent.com/anransu983-sketch/lin-ios-releases/main/releases/lin-ios-0.10.14-unsigned.ipa",
+  "sha256": "de94a6dbd42e299b2b98e3db577c20ae3ef0cddb65d1c524cb87da5eb20b8a4a",
+  "size": 30794934
 }

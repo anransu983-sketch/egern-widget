@@ -1,9 +1,9 @@
 {
-  "version": "0.10.0",
-  "build": 12,
-  "ipa_url": "https://raw.githubusercontent.com/anransu983-sketch/egern-widget/main/lin-ios/releases/lin-ios-0.10.0-unsigned.ipa",
-  "ipaUrl": "https://raw.githubusercontent.com/anransu983-sketch/egern-widget/main/lin-ios/releases/lin-ios-0.10.0-unsigned.ipa",
-  "size": 28500966,
-  "sha256": "3aed4e511366e3720c3cfdb117518c4c6d9864a94de1082a148d07d125151982",
-  "notes": "播放画幅四档（与安卓琳同口径）：适应＝裁边满屏无黑边（竖屏自动完整）、填充＝拉伸满屏、完整＝全画面留黑边、智能＝微放大去黑边最多裁一成。VLC/MPV 双引擎都支持，播放器菜单或设置→播放切换，即时生效。"
+  "version": "0.10.7",
+  "build": 19,
+  "ipa_url": "https://raw.githubusercontent.com/anransu983-sketch/lin-ios-releases/main/releases/lin-ios-0.10.7-unsigned.ipa",
+  "ipaUrl": "https://raw.githubusercontent.com/anransu983-sketch/lin-ios-releases/main/releases/lin-ios-0.10.7-unsigned.ipa",
+  "size": 29994301,
+  "sha256": "46bc2bdcbd0db49dd04007a456c1ce7e25a87359109d71109f8da92d912d15a1",
+  "notes": "发现页 Hero 氛围渐变过渡，继续观看衔接更顺；全仓 bug 审计修复：选集下一集、退出播放切集、MPV 代理串集、观影环境过滤、备份漏键、豆瓣错配、弹幕串剧等。"
 }

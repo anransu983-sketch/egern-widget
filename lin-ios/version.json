@@ -1,8 +1,8 @@
 {
-  "version": "0.10.12",
-  "build": 24,
-  "notes": "服务器计数真实总数、资源库去模块分组、密钥打码、详情氛围色提亮、空间明细可清理、设置底部留白",
-  "ipa_url": "https://raw.githubusercontent.com/anransu983-sketch/lin-ios-releases/main/releases/lin-ios-0.10.12-unsigned.ipa",
-  "sha256": "e21b2979b6229430db5b30900e5ced9d9a3ceda5e1b772cb0184660edbd8ee51",
-  "size": 30407373
+  "version": "0.10.13",
+  "build": 25,
+  "notes": "反代流量页形状语言重做：汇总仪表弧+大数字、节点卡大圆角+内嵌分组+胶囊标签、细柱渐变柱状图、滚动重影修复",
+  "ipa_url": "https://raw.githubusercontent.com/anransu983-sketch/lin-ios-releases/main/releases/lin-ios-0.10.13-unsigned.ipa",
+  "sha256": "b72d995bee2b8eb3b0845131f355534645ee476236c72b258d316c3b3600cf8f",
+  "size": 30441049
 }

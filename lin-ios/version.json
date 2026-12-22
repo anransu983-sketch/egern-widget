@@ -1,8 +1,8 @@
 {
-  "version": "0.10.14",
-  "build": 26,
-  "notes": "反代面板可点击互动；发现页页面管理与片单广场、Hero 多源评分；墨云阁弹幕聚合源；保号提醒、聚合海报墙、离线下载、音量保护；Libra 地区热播/Top250/即将上映模块。",
-  "ipa_url": "https://raw.githubusercontent.com/anransu983-sketch/lin-ios-releases/main/releases/lin-ios-0.10.14-unsigned.ipa",
-  "sha256": "de94a6dbd42e299b2b98e3db577c20ae3ef0cddb65d1c524cb87da5eb20b8a4a",
-  "size": 30794934
+  "version": "0.10.15",
+  "build": 27,
+  "notes": "MPV 改 vo=gpu 治闪退；评分年份/搜索防抖/首页缓存/集列表缓存修复；更多面板功能模块网格长按拖排、弹幕图标常驻精致化、弹幕源全名胶囊；Libra 顺延批：轮播来源/模块样式/图标库/字幕HDR/下载选项/反代添加/个人数据ZIP/缓存上限/手势细项；发现页玻璃服务器胶囊。",
+  "ipa_url": "https://raw.githubusercontent.com/anransu983-sketch/lin-ios-releases/main/releases/lin-ios-0.10.15-unsigned.ipa",
+  "sha256": "00c26df5ecfaa72bc79a2dfac06cffd819e9b048425d542900742045b66260bf",
+  "size": 31000102
 }

@@ -1,8 +1,8 @@
 {
-  "version": "0.10.8",
-  "build": 20,
-  "notes": "设置页布局调整：检查更新并入应用卡、备份与导入下移；记录页借鉴安卓琳：月份横幅、海报日历、最近观看。",
-  "ipa_url": "https://raw.githubusercontent.com/anransu983-sketch/lin-ios-releases/main/releases/lin-ios-0.10.8-unsigned.ipa",
-  "sha256": "940470c7154eed626c9c326a43e2574a5f843c7d3282aa3595dc83dddf494728",
-  "size": 30049097
+  "version": "0.10.9",
+  "build": 21,
+  "notes": "记录页修复（滚动重影/最近观看去重/海报回填/年份千分位）；新增模块中心（TMDB/动漫数据/自定义弹幕/智能搜索，TMDB/OMDb key 页内填写验证）；发现页新增高分剧集/高分电影/分类浏览/热门人物；数据与资源页（聚合搜索/数据源计数/选源排序/元数据语言）；环境 PIN 解锁；更新红点持久化。",
+  "ipa_url": "https://raw.githubusercontent.com/anransu983-sketch/lin-ios-releases/main/releases/lin-ios-0.10.9-unsigned.ipa",
+  "sha256": "11b03306e85db15a32fb32e4672d43d3845faa00768db58598d3b5167a2804ee",
+  "size": 30226367
 }

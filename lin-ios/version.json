@@ -1,8 +1,8 @@
 {
-  "version": "0.10.10",
-  "build": 22,
-  "notes": "路线图补齐：TMDB 正在热映/播出/趋势/平台/公司模块、资源库分组、外观模式（跟随系统/浅/深）、下一集预缓冲本地文件、跳过提醒/取消保留按钮/章节关键词跳过、音频首选语言、播放器按钮显隐/双击动作/滑动锁定、提醒默认时间、线路反代地址、AI字幕系统翻译（iOS 18+）；MPV 崩溃守卫与诊断（引擎/代理/首帧，失败自动回退）、日志落盘 Documents 按天保留7天可导出。",
-  "ipa_url": "https://raw.githubusercontent.com/anransu983-sketch/lin-ios-releases/main/releases/lin-ios-0.10.10-unsigned.ipa",
-  "sha256": "6c1220c1336981f6498d3825c09febed78645dc57d02d1a124ad23469659cc77",
-  "size": 30389612
+  "version": "0.10.11",
+  "build": 23,
+  "notes": "MPV 播放中崩溃修复：Anime4K 起播前分级、播放中不再改 shader 链；日志去重；崩溃守卫播放期降级；首帧优化；媒体库请求合并。",
+  "ipa_url": "https://raw.githubusercontent.com/anransu983-sketch/lin-ios-releases/main/releases/lin-ios-0.10.11-unsigned.ipa",
+  "sha256": "d13e172433697c5a302432199be490c8a48d1ea0cfccd6e477cc2464e2cdcd8f",
+  "size": 30391533
 }

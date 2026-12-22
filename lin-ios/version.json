@@ -1,8 +1,8 @@
 {
-  "version": "0.10.17",
-  "build": 29,
-  "notes": "反代面板每小时流量无数据时明说需网关升级不画假图；深紫页导航与分段文字改白；底栏不再遮挡记录入口",
-  "ipa_url": "https://raw.githubusercontent.com/anransu983-sketch/lin-ios-releases/main/releases/lin-ios-0.10.17-unsigned.ipa",
-  "sha256": "44d8a564733c227a1074f932bae4dfb107ce46c3d6351bf435c771344566d99f",
-  "size": 31009383
+  "version": "0.10.18",
+  "build": 30,
+  "notes": "新增 SSH 终端（学梦盒插件：服务器卡片点选直连、IP隐藏、私钥生成、指纹校验、迁移备份口令加密、梦盒备份粘贴导入、一键命令）；反代面板已升级节点部分显示",
+  "ipa_url": "https://raw.githubusercontent.com/anransu983-sketch/lin-ios-releases/main/releases/lin-ios-0.10.18-unsigned.ipa",
+  "sha256": "75328dbcec0b0929cbbe2d89c55be34282f3ba949b41548b10f7c0d3bd59b6af",
+  "size": 35524248
 }

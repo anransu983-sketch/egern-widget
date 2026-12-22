@@ -1,8 +1,8 @@
 {
-  "version": "0.10.18",
-  "build": 30,
-  "notes": "新增 SSH 终端（学梦盒插件：服务器卡片点选直连、IP隐藏、私钥生成、指纹校验、迁移备份口令加密、梦盒备份粘贴导入、一键命令）；反代面板已升级节点部分显示",
-  "ipa_url": "https://raw.githubusercontent.com/anransu983-sketch/lin-ios-releases/main/releases/lin-ios-0.10.18-unsigned.ipa",
-  "sha256": "75328dbcec0b0929cbbe2d89c55be34282f3ba949b41548b10f7c0d3bd59b6af",
-  "size": 35524248
+  "version": "0.10.19",
+  "build": 31,
+  "notes": "梦盒迁移备份导入扩候选（JSON包裹/PBKDF2 60万次/SHA1/scrypt/多布局）；设置拆掉单独入口各项归位（轮播→展示、卡片图标库→外观、HDR→字幕、下载→离线、个人数据→备份、手势缓存→播放、反代节点添加→反代配置）；MPV彻底禁用回落VLC不再闪退；修崩溃抓取自己崩",
+  "ipa_url": "https://raw.githubusercontent.com/anransu983-sketch/lin-ios-releases/main/releases/lin-ios-0.10.19-unsigned.ipa",
+  "sha256": "8d2715ff9bd2c1866d5486c66c97b57adc796c4b0d99a34988599fe8301777db",
+  "size": 35565179
 }

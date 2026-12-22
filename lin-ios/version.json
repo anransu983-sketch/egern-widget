@@ -1,8 +1,8 @@
 {
-  "version": "0.10.11",
-  "build": 23,
-  "notes": "MPV 播放中崩溃修复：Anime4K 起播前分级、播放中不再改 shader 链；日志去重；崩溃守卫播放期降级；首帧优化；媒体库请求合并。",
-  "ipa_url": "https://raw.githubusercontent.com/anransu983-sketch/lin-ios-releases/main/releases/lin-ios-0.10.11-unsigned.ipa",
-  "sha256": "d13e172433697c5a302432199be490c8a48d1ea0cfccd6e477cc2464e2cdcd8f",
-  "size": 30391533
+  "version": "0.10.12",
+  "build": 24,
+  "notes": "服务器计数真实总数、资源库去模块分组、密钥打码、详情氛围色提亮、空间明细可清理、设置底部留白",
+  "ipa_url": "https://raw.githubusercontent.com/anransu983-sketch/lin-ios-releases/main/releases/lin-ios-0.10.12-unsigned.ipa",
+  "sha256": "e21b2979b6229430db5b30900e5ced9d9a3ceda5e1b772cb0184660edbd8ee51",
+  "size": 30407373
 }

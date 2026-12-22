@@ -1,8 +1,8 @@
 {
-  "version": "0.10.16",
-  "build": 28,
-  "notes": "MPV 保守档+实验开关、崩溃抓取、预告片解析、反代面板四tab",
-  "ipa_url": "https://raw.githubusercontent.com/anransu983-sketch/lin-ios-releases/main/releases/lin-ios-0.10.16-unsigned.ipa",
-  "sha256": "eaf9b49d418ddd783d9070202bb9f854b6660213a170e17e76bca95767663830",
-  "size": 31003860
+  "version": "0.10.17",
+  "build": 29,
+  "notes": "反代面板每小时流量无数据时明说需网关升级不画假图；深紫页导航与分段文字改白；底栏不再遮挡记录入口",
+  "ipa_url": "https://raw.githubusercontent.com/anransu983-sketch/lin-ios-releases/main/releases/lin-ios-0.10.17-unsigned.ipa",
+  "sha256": "44d8a564733c227a1074f932bae4dfb107ce46c3d6351bf435c771344566d99f",
+  "size": 31009383
 }

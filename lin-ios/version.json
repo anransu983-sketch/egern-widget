@@ -1,8 +1,8 @@
 {
-  "version": "0.10.20",
-  "build": 32,
-  "notes": "修复导入闪退：服务器去重自检；终端导入后台试解密带进度取消与诊断，扩 Argon2id/UTF-16 候选",
-  "ipa_url": "https://raw.githubusercontent.com/anransu983-sketch/lin-ios-releases/main/releases/lin-ios-0.10.20-unsigned.ipa",
-  "sha256": "8f34d5cf392e8f3cef8eb4fbb796f62bc85ab7a38cb251b403143692ce0dd1fc",
-  "size": 35590035
+  "version": "0.10.23",
+  "build": 35,
+  "notes": "SSH 终端拆为独立 App「琳终端」1.0.0，琳内移除终端入口与 SwiftTerm/Citadel 依赖；含 0.10.22 的 2x 长按/自动跳过修复与反代面板重做、0.10.21 的 MPV 与终端导入修复",
+  "ipa_url": "https://raw.githubusercontent.com/anransu983-sketch/lin-ios-releases/main/releases/lin-ios-0.10.23-unsigned.ipa",
+  "sha256": "7a815950058abc93594807ad7bc97058e074701a549d98d375beb9ce27c27ec6",
+  "size": 31359661
 }

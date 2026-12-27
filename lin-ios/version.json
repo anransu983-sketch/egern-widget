@@ -1,8 +1,8 @@
 {
-  "version": "0.10.23",
-  "build": 35,
-  "notes": "SSH 终端拆为独立 App「琳终端」1.0.0，琳内移除终端入口与 SwiftTerm/Citadel 依赖；含 0.10.22 的 2x 长按/自动跳过修复与反代面板重做、0.10.21 的 MPV 与终端导入修复",
-  "ipa_url": "https://raw.githubusercontent.com/anransu983-sketch/lin-ios-releases/main/releases/lin-ios-0.10.23-unsigned.ipa",
-  "sha256": "7a815950058abc93594807ad7bc97058e074701a549d98d375beb9ce27c27ec6",
-  "size": 31359661
+  "version": "0.10.28",
+  "build": 40,
+  "notes": "新增 AI 助手（设置 → AI 助手）：OpenAI 兼容接口（服务商预置/从接口拉模型/手动模型/温度）、额度与消耗统计、服务端额度查询、双阈值额度提醒、人物卡（导入/导出/蒸馏）、AI 聊天（可选人物卡人格）；详情页新增 AI 解析（剧情解析/人物关系/看点推荐/无剧透简介）。API Key 只存 Keychain，不进备份。",
+  "ipa_url": "https://raw.githubusercontent.com/anransu983-sketch/lin-ios-releases/main/releases/lin-ios-0.10.28-unsigned.ipa",
+  "sha256": "2c70bd4f5970fa0603444c7f285e95d45809f52a4bf6e0bbd6019e90ae93a181",
+  "size": 32139780
 }

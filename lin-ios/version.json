@@ -1,8 +1,8 @@
 {
-  "version": "0.10.30",
-  "build": 42,
-  "notes": "人物卡导入改用系统原生文件选择器并全链路记日志，文件里长按 zip 用琳打开也能导入；预置模型更新到现行型号，401/403 加中文提示；AI 聊天记录按人格持久化、长短期记忆、发图片与表情、人格可发表情/画图/头像；用量下加剩余额度；多 API 档案保存与切换；可设置是否允许 AI 读取观影记录。",
-  "ipa_url": "https://raw.githubusercontent.com/anransu983-sketch/lin-ios-releases/main/releases/lin-ios-0.10.30-unsigned.ipa",
-  "sha256": "3ee4c044484dfaa5b0cf71c2649f4dcfa254a0a9d911cc714edc5d478fb21c37",
-  "size": 32297234
+  "version": "0.10.31",
+  "build": 43,
+  "notes": "画中画优化：离开自动进入画中画默认开（手动关过的不覆盖），回桌面/切应用自动缩成小窗，拉控制中心等临时打断不误触发；小窗里播放、暂停、快进快退与进度同步；点小窗回琳恢复全屏续播不重播，后台关小窗暂停并回写进度；画中画全链路日志。",
+  "ipa_url": "https://raw.githubusercontent.com/anransu983-sketch/lin-ios-releases/main/releases/lin-ios-0.10.31-unsigned.ipa",
+  "sha256": "3f2df2fbf6eff9a5b44dc53c6b3d36a6273a9117cab6f5d17e6a684c752515b0",
+  "size": 32306661
 }

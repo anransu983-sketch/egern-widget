@@ -1,8 +1,8 @@
 {
-  "version": "0.10.31",
-  "build": 43,
-  "notes": "画中画优化：离开自动进入画中画默认开（手动关过的不覆盖），回桌面/切应用自动缩成小窗，拉控制中心等临时打断不误触发；小窗里播放、暂停、快进快退与进度同步；点小窗回琳恢复全屏续播不重播，后台关小窗暂停并回写进度；画中画全链路日志。",
-  "ipa_url": "https://raw.githubusercontent.com/anransu983-sketch/lin-ios-releases/main/releases/lin-ios-0.10.31-unsigned.ipa",
-  "sha256": "3f2df2fbf6eff9a5b44dc53c6b3d36a6273a9117cab6f5d17e6a684c752515b0",
-  "size": 32306661
+  "version": "0.10.32",
+  "build": 44,
+  "notes": "画中画黑边修复：小窗比例跟随片源，画面填满窗口不再上下黑边（全屏各画幅模式观感不变）；起播后小窗未就绪时点按不再报错，排队等就绪自动打开，超时有提示。",
+  "ipa_url": "https://raw.githubusercontent.com/anransu983-sketch/lin-ios-releases/main/releases/lin-ios-0.10.32-unsigned.ipa",
+  "sha256": "cc522b303a392234d7dbeafbaa8c64d15ca4805a7731e6080fe61da35be6bb80",
+  "size": 32309183
 }

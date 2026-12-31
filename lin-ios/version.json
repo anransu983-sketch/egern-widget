@@ -1,8 +1,8 @@
 {
-  "version": "0.10.33",
-  "build": 45,
-  "notes": "聊天更像和她聊天：长期记忆保留 2000 条、每轮带 200 条原文、满 200 条整理（手动几条也能整）；气泡带头像，标题显示她的名字，切换收进菜单；观影记录扩到最近 60 部并挪到对话末尾；记录页海报缺失修复（本地互借、变体标题、选图优先有图、图片兜底）。",
-  "ipa_url": "https://raw.githubusercontent.com/anransu983-sketch/lin-ios-releases/main/releases/lin-ios-0.10.33-unsigned.ipa",
-  "sha256": "84df66c02b4627ce2491fa04172aed5993d078518aebc11bf5471508d872fd09",
-  "size": 32337943
+  "version": "0.10.34",
+  "build": 46,
+  "notes": "聊天页微信式改版：灰底、方形头像、绿白气泡带尾巴、时间分隔、微信输入栏；可设自己的头像（菜单或点头像选图，可恢复默认）；菜单可切换模型（搜索/刷新/手填）。顶栏只留返回、名字和「…」，长期记忆与清空收进菜单。",
+  "ipa_url": "https://raw.githubusercontent.com/anransu983-sketch/lin-ios-releases/main/releases/lin-ios-0.10.34-unsigned.ipa",
+  "sha256": "ad7dc201f6cafd903d18422d6561c86b64b397fbf52dc6a9cbf33501a45f2ee3",
+  "size": 32404249
 }

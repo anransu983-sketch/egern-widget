@@ -1,8 +1,8 @@
 {
-  "version": "0.10.32",
-  "build": 44,
-  "notes": "画中画黑边修复：小窗比例跟随片源，画面填满窗口不再上下黑边（全屏各画幅模式观感不变）；起播后小窗未就绪时点按不再报错，排队等就绪自动打开，超时有提示。",
-  "ipa_url": "https://raw.githubusercontent.com/anransu983-sketch/lin-ios-releases/main/releases/lin-ios-0.10.32-unsigned.ipa",
-  "sha256": "cc522b303a392234d7dbeafbaa8c64d15ca4805a7731e6080fe61da35be6bb80",
-  "size": 32309183
+  "version": "0.10.33",
+  "build": 45,
+  "notes": "聊天更像和她聊天：长期记忆保留 2000 条、每轮带 200 条原文、满 200 条整理（手动几条也能整）；气泡带头像，标题显示她的名字，切换收进菜单；观影记录扩到最近 60 部并挪到对话末尾；记录页海报缺失修复（本地互借、变体标题、选图优先有图、图片兜底）。",
+  "ipa_url": "https://raw.githubusercontent.com/anransu983-sketch/lin-ios-releases/main/releases/lin-ios-0.10.33-unsigned.ipa",
+  "sha256": "84df66c02b4627ce2491fa04172aed5993d078518aebc11bf5471508d872fd09",
+  "size": 32337943
 }

@@ -1,8 +1,8 @@
 {
-  "version": "0.10.34",
-  "build": 46,
-  "notes": "聊天页微信式改版：灰底、方形头像、绿白气泡带尾巴、时间分隔、微信输入栏；可设自己的头像（菜单或点头像选图，可恢复默认）；菜单可切换模型（搜索/刷新/手填）。顶栏只留返回、名字和「…」，长期记忆与清空收进菜单。",
-  "ipa_url": "https://raw.githubusercontent.com/anransu983-sketch/lin-ios-releases/main/releases/lin-ios-0.10.34-unsigned.ipa",
-  "sha256": "ad7dc201f6cafd903d18422d6561c86b64b397fbf52dc6a9cbf33501a45f2ee3",
-  "size": 32404249
+  "version": "0.10.35",
+  "build": 47,
+  "notes": "人物卡生图：生图接口与聊天拆开（独立 Base URL/Key/模型，留空沿用聊天档案，带测试生图）；新增角色设定卡创作（套装参考/白底六格/灰棚四格/经典设定四版式，风格预设，提示词可改，姿势/服装参考检索组配方，结果可存相册、设为人物卡头像、存本机历史）；聊天发图自动带人物一致性与单场景指令。参考图只运行时加载、不打包；检索默认安全模式并二次过滤。",
+  "ipa_url": "https://raw.githubusercontent.com/anransu983-sketch/lin-ios-releases/main/releases/lin-ios-0.10.35-unsigned.ipa",
+  "sha256": "e08cb21ca25a534b24fc20b60984637aa2dda7d1f64f7d58d46a60e6a947de9f",
+  "size": 32537923
 }
